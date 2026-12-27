@@ -1,0 +1,810 @@
+<!DOCTYPE html><html lang="zh-CN" class=""><head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maks Art — 工作室 | 画廊，卢布尔雅那</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+      <style>
+    :root {
+      --white: #FFFFFF;
+      --sage: #EDF1EE;
+      --silver: #D4D8DC;
+      --slate: #525D66;
+      --ink: #181A18;
+      --accent: #1B3B2B;
+      --charcoal: #181A18;
+      --warm-white: #FFFFFF;
+      --paper: #EDF1EE;
+      --paper-card: #FFFFFF;
+      --line: #D4D8DC;
+      --muted: #525D66;
+      --fn-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --fn-serif: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    ::selection,
+    *::selection {
+      background-color: #EDF1EE !important;
+      color: #181A18 !important;
+    }
+
+    ::-moz-selection,
+    *::-moz-selection {
+      background-color: #EDF1EE !important;
+      color: #181A18 !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--fn-sans);
+      background: var(--white);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ── NAV (MINIMALIST 3-STATE GALLERY-GRADE HEADER) ────────────────── */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      transform: translateY(0);
+      z-index: 500;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      padding: 24px 52px;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid transparent;
+      border-radius: 0;
+      box-shadow: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      opacity: 1;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  padding 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-brand img {
+      height: 28px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      font-size: 10.5px;
+      letter-spacing: 0.03em0.16;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      color: var(--ink);
+      opacity: 0.78;
+      transition: opacity 0.22s ease;
+    }
+
+    .nav-links a:hover {
+      opacity: 1;
+    }
+
+    .nav-links a:focus-visible {
+      outline: 1px solid var(--ink);
+      outline-offset: 3px;
+      opacity: 1;
+    }
+
+    .nav-links .has-dropdown {
+      position: relative;
+    }
+
+    .nav-dropdown {
+      display: block;
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      background: var(--white);
+      border: 1px solid var(--silver);
+      border-radius: 2px;
+      min-width: 196px;
+      list-style: none;
+      padding: 6px;
+      z-index: 550;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      box-shadow: 0 12px 32px rgba(24, 26, 24, 0.06);
+      transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.22s;
+    }
+
+    .has-dropdown:hover .nav-dropdown,
+    .has-dropdown:focus-within .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .nav-dropdown li a {
+      display: block;
+      padding: 9px 18px;
+      font-size: 10px;
+      letter-spacing: 0.03em0.14;
+      text-transform: uppercase;
+      color: var(--ink);
+      opacity: 0.85;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, background 0.15s ease;
+    }
+
+    .nav-dropdown li a:hover {
+      opacity: 1;
+      background: var(--sage);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10.5px;
+      letter-spacing: 0.03em0.16;
+      text-transform: uppercase;
+      color: var(--ink);
+      border: none;
+      background: transparent;
+      padding: 4px 2px;
+      transition: opacity 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .lang-toggle:hover {
+      color: var(--accent);
+    }
+
+    .lang-toggle:focus-visible {
+      outline: 1px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 22px;
+      height: 16px;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .nav-toggle span {
+      display: block;
+      height: 1.5px;
+      width: 100%;
+      background: var(--ink);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .nav-toggle.is-active span:nth-child(1) {
+      transform: translateY(6.5px) rotate(45deg);
+    }
+
+    .nav-toggle.is-active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle.is-active span:nth-child(3) {
+      transform: translateY(-6.5px) rotate(-45deg);
+    }
+
+    .nav-toggle:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .nav-mobile-panel {
+      display: none;
+      flex-direction: column;
+      position: fixed;
+      top: 64px;
+      left: 12px;
+      right: 12px;
+      background: var(--white);
+      border: 1px solid var(--silver);
+      border-radius: 2px;
+      z-index: 199;
+      padding: 12px 20px 18px;
+    }
+
+    .nav-mobile-panel.is-open {
+      display: flex;
+    }
+
+    .nav-mobile-panel a {
+      padding: 12px 4px;
+      border-bottom: 1px solid var(--silver);
+      font-size: 11px;
+      letter-spacing: 0.03em0.14;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .nav-mobile-panel a:last-child {
+      border-bottom: none;
+    }
+
+    .nav-mobile-panel a.active {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* ── HERO (PURE CENTERED COMPOSITION — NO SIDE DRAWING) ─────────── */
+    .hero {
+      position: relative;
+      height: auto;
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 132px 32px 76px;
+      overflow: hidden;
+      background: var(--white);
+      border-bottom: 1px solid var(--silver);
+      text-align: center;
+    }
+
+    .hero-logo-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      width: 100%;
+      max-width: min(820px, 88vw);
+      margin: 0 auto 36px;
+      z-index: 2;
+      flex-shrink: 0;
+    }
+
+    .hero-bg,
+    .hero-logo-img {
+      position: relative;
+      inset: auto;
+      width: 100%;
+      height: auto;
+      max-width: min(820px, 88vw);
+      max-height: 300px;
+      aspect-ratio: 3 / 1;
+      object-fit: contain;
+      object-position: center center;
+      padding: 0;
+      margin: 0 auto;
+      opacity: 1;
+      visibility: visible;
+      z-index: 2;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      padding: 0 16px;
+      max-width: 680px;
+      text-align: center;
+    }
+
+    .hero-studio-title {
+      font-family: var(--fn-sans);
+      font-size: 10.5px;
+      letter-spacing: 0.03em0.28;
+      text-transform: uppercase;
+      color: var(--slate);
+      font-weight: 600;
+    }
+
+    .hero-tagline {
+      font-family: var(--fn-sans);
+      font-size: 15.5px;
+      font-weight: 400;
+      color: var(--ink);
+      max-width: 540px;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* ── ABOUT ───────────────────────────────────────── */
+    .section-about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .about-image {
+      overflow: hidden;
+      min-height: 560px;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .about-image:hover img {
+      transform: none;
+    }
+
+    .about-text {
+      padding: 80px 72px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--white);
+    }
+
+    .about-eyebrow {
+      font-size: 10px;
+      letter-spacing: 0.03em0.28;
+      text-transform: uppercase;
+      color: var(--slate);
+      margin-bottom: 30px;
+    }
+
+    .about-bio {
+      font-family: var(--fn-sans);
+      font-size: 15.5px;
+      line-height: 1.8;
+      font-style: normal;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .about-links-p {
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: var(--slate);
+      margin-bottom: 8px;
+    }
+
+    .about-links-p a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--silver);
+      transition: text-decoration-color 0.18s ease;
+    }
+
+    .about-links-p a:hover {
+      text-decoration-color: var(--ink);
+    }
+
+    .about-sig {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-left: 0;
+      margin-top: 8px;
+    }
+
+    .about-sig img {
+      height: 76px;
+      width: auto;
+      mix-blend-mode: multiply;
+      opacity: 0.88;
+    }
+
+    /* ── ART SCROLL ──────────────────────────────────── */
+    .section-art-scroll {
+      padding: 88px 0 88px 52px;
+      background: var(--white);
+      border-top: 1px solid var(--silver);
+    }
+
+    .art-scroll-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-right: 52px;
+      margin-bottom: 44px;
+    }
+
+    .art-scroll-title {
+      font-family: var(--fn-serif);
+      font-size: clamp(26px, 2.8vw, 38px);
+      font-weight: 400;
+      color: var(--ink);
+    }
+
+    .art-scroll-link {
+      font-size: 10px;
+      letter-spacing: 0.03em0.2;
+      text-transform: uppercase;
+      color: var(--slate);
+      border-bottom: 1px solid var(--silver);
+      padding-bottom: 2px;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .art-scroll-link:hover {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .art-scroll-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding-bottom: 16px;
+      padding-right: 52px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      cursor: grab;
+    }
+
+    .art-scroll-track:active {
+      cursor: grabbing;
+    }
+
+    .art-scroll-track::-webkit-scrollbar {
+      height: 2px;
+    }
+
+    .art-scroll-track::-webkit-scrollbar-track {
+      background: var(--silver);
+    }
+
+    .art-scroll-track::-webkit-scrollbar-thumb {
+      background: var(--slate);
+    }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: flex;
+      }
+
+      .section-about {
+        grid-template-columns: 1fr;
+      }
+
+      .about-image {
+        min-height: 360px;
+      }
+
+      .about-text {
+        padding: 48px 28px;
+      }
+
+      .section-art-scroll {
+        padding: 64px 0 64px 24px;
+      }
+
+      .art-scroll-head {
+        padding-right: 24px;
+      }
+
+      .art-scroll-track {
+        padding-right: 24px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="transitions.css">
+<link type="text/css" rel="stylesheet" charset="UTF-8" href="https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.zZZZhVqDDCw.L.W.O/am=BECAAQ/d=0/rs=AN8SPfreld5KM52lJgLi44qeAC03eRorPQ/m=el_main_css"><script type="text/javascript" charset="UTF-8" src="https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.sl.D0uldnZNkJQ.O/am=BECAAQ/d=1/ed=1/rs=AN8SPfrJXKySXnopdQzVIip0jJWpj-f-lg/m=el_main"></script></head>
+
+<body style="">
+
+  <!-- ── NAV ── -->
+      <nav class="nav">
+    <a href="index-zh.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-zh.html">作品集</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-zh.html">完整作品集</a></li>
+            <li><a href="over-the-years-zh.html">历年作品</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-zh.html">3D画廊</a></li>
+        <li class="has-dropdown">
+          <a href="shop-zh.html">商店与定制</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-zh.html">版画与原画</a></li>
+            <li><a href="shop-zh.html#commissions-guide">专属定制委托</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">周边与卫衣商店 ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-zh.html">关于与展览</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-zh.html">展览记录</a></li>
+            <li><a href="process-zh.html">绘画过程</a></li>
+            <li><a href="index-zh.html#about">艺术家简介与联系</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">ZH ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-zh.html">作品集</a>
+    <a href="over-the-years-zh.html">历年作品</a>
+    <a href="gallery-3d-zh.html">3D画廊</a>
+    <a href="shop-zh.html">商店与定制</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">周边与卫衣商店 ↗</a>
+    <a href="exhibitions-zh.html">展览记录</a>
+    <a href="process-zh.html">绘画过程</a>
+    <a href="index-zh.html#about">艺术家简介与联系</a>
+  </div>
+
+      <!-- ── HERO ── -->
+  <section class="hero">
+    <a href="index-zh.html" class="hero-logo-link" aria-label="Maks Art — 工作室 | 画廊，卢布尔雅那">
+      <img
+        class="hero-bg hero-logo-img is-visible"
+        src="brand_assets/logo/logo_banner.png"
+        width="3072"
+        height="1023"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+        alt="Maks Art — 工作室 | 画廊，卢布尔雅那"
+      >
+    </a>
+    <div class="hero-content">
+      <p class="hero-studio-title">Maks Art — 工作室 | 画廊，卢布尔雅那</p>
+      <p class="hero-tagline">由数以万计的手工微点构筑而成的建筑铅笔画与微点画奇幻世界。</p>
+      <div class="hero-actions">
+        <a href="portfolio-zh.html" class="btn-gallery-primary">浏览完整作品集</a>
+        <a href="gallery-3d-zh.html" class="btn-gallery-secondary">3D 虚拟画廊</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT / INTRO ── -->
+  <section class="section-about" id="about">
+    <div class="about-image">
+      <img src="brand_assets/personal/Maks and drawings.jpg" alt="马克和他的画作">
+    </div>
+    <div class="about-text">
+      <p class="about-eyebrow">介绍</p>
+      <div class="bio-beats-grid">
+        <div class="bio-beat-card">
+          <span class="bio-beat-label">创作理念与建筑视野</span>
+          <p class="about-bio">
+        我叫马克, 科帕奇（Maks Kopač）。从事美术创作已有十二年有余，铅笔是我最主要的创作媒介。我以此构建出深思熟虑、视觉层次极其丰富的奇妙世界。
+      </p>
+          <p class="about-bio">
+        我的艺术风格以虚幻的奇幻意象与真实建筑结构的精妙交融而著称。出于对建筑构件与空间美学的浓厚兴趣，我从多次旅行与实地考察中汲取了无尽的灵感。我的创作过程非常自由随性，作画时跟从思绪的流淌，在画布上不断融入新元素，摆脱既定条框的束缚自然展开构图。
+      </p>
+        </div>
+        <div class="bio-beat-card">
+          <span class="bio-beat-label">微点画（Stippling）工艺</span>
+          <p class="about-bio">
+        我作品的灵魂深藏于极致的细节之中。远观时画面宏大和谐，而当走近细看，隐藏的精微细节与层出不穷的新视界便会逐一显露。每一幅作品都需要耗费大量的时间、耐心与心血——由数以万计的细小微点点缀而成，凝结了数百小时的专注凝神与不计其数的画笔磨损。历经岁月的沉淀，我的风格已从早期的简朴形态蜕变为如今令人惊叹的极度精密。
+      </p>
+        </div>
+        <div class="bio-beat-card">
+          <span class="bio-beat-label">艺术收藏与工作室动态</span>
+          <p class="about-links-p">
+        欢迎关注我的<a href="https://www.instagram.com/maksart.eu/">Instagram</a>和<a href="https://www.youtube.com/@max_ar.t">YouTube</a>账号，获取最新动态和作品进度。<br>
+        也欢迎访问我的<a href="shop-zh.html">商店</a>，浏览我的原创绘画和版画作品。
+      </p>
+        </div>
+      </div>
+      <div class="bio-cta-bar">
+        <a href="shop-zh.html" class="btn-gallery-primary">浏览原画与档案级版画</a>
+        <a href="shop-zh.html#commissions-guide" class="btn-gallery-secondary">申请专属定制</a>
+      </div>
+      <p class="about-sig"><img src="brand_assets/personal/Maks_podpis.png" alt="马克的签名"></p>
+    </div>
+  </section>
+
+  <!-- ── EXHIBITIONS & LJUBLJANA STUDIO CREDIBILITY PROOF ── -->
+  <section class="section-credibility-proof" id="exhibitions-highlight">
+    <div class="credibility-inner">
+      <div class="credibility-copy">
+        <p class="credibility-eyebrow">展览履历与工作室根基, 斯洛文尼亚，卢布尔雅那</p>
+        <h2 class="credibility-title">画廊展览与机构呈现</h2>
+        <p class="credibility-desc">从 Galerija G+ 的个人回顾展，到卢布尔雅那城市博物馆（Mestni muzej Ljubljana）与 Pionirski dom 的联合展览，Maks Kopač 的石墨作品将微观手绘点画与实体展览空间融为一体。</p>
+        <a href="exhibitions-zh.html" class="btn-gallery-secondary">查看全部展览记录 (2018–2026) →</a>
+      </div>
+      <div class="credibility-highlights">
+        <div class="credibility-stat-card">
+          <span class="credibility-stat-num">6</span>
+          <span class="credibility-stat-label">个展与联合展览</span>
+          <p class="credibility-stat-sub">2018–2026年间于卢布尔雅那举办的画廊与博物馆展览。</p>
+        </div>
+        <div class="credibility-stat-card">
+          <span class="credibility-stat-num">Minitia</span>
+          <span class="credibility-stat-label">2026 个人展览</span>
+          <p class="credibility-stat-sub">于卢布尔雅那 Galerija G+ 举办的建筑石墨原画个展。</p>
+        </div>
+        <div class="credibility-stat-card">
+          <span class="credibility-stat-num">140gsm</span>
+          <span class="credibility-stat-label">档案级石墨标准</span>
+          <p class="credibility-stat-sub">手绘微点画原画，采用防紫外线博物馆级定画液封存。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ART SCROLL ── -->
+  <section class="section-art-scroll">
+    <div class="art-scroll-head">
+      <h2 class="art-scroll-title">艺术作品选择</h2>
+      <a href="portfolio-zh.html" class="art-scroll-link">查看完整作品集</a>
+    </div>
+    <div class="art-scroll-wrapper">
+      <div class="art-scroll-track" id="artTrack">
+
+        <div class="art-item"><img src="brand_assets/portfolio/mont_saint_michel.jpg" alt="圣米歇尔山"><p class="art-item-caption">圣米歇尔山</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="圣母百花大教堂"><p class="art-item-caption">圣母百花大教堂</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/rocky_citadel.jpg" alt="洛基城堡"><p class="art-item-caption">洛基城堡</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/steampunk_tower.jpg" alt="蒸汽朋克塔"><p class="art-item-caption">蒸汽朋克塔</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/medieval_tower.jpg" alt="中世纪塔"><p class="art-item-caption">中世纪塔</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/living_on_the_edge.jpg" alt="游走在边缘"><p class="art-item-caption">游走在边缘</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/mountain_palaces.jpg" alt="山间宫殿"><p class="art-item-caption">山间宫殿</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/french_village.jpg" alt="法国村庄"><p class="art-item-caption">法国村庄</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/carst_village.jpg" alt="卡斯特村"><p class="art-item-caption">卡斯特村</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/cliff_towers.jpg" alt="悬崖塔楼"><p class="art-item-caption">悬崖塔楼</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/medieval_house.jpg" alt="中世纪房屋"><p class="art-item-caption">中世纪房屋</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/medieval_cottage.jpg" alt="中世纪小屋"><p class="art-item-caption">中世纪小屋</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/on_the_cliffs.jpg" alt="在悬崖上"><p class="art-item-caption">在悬崖上</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/bled_island.jpg" alt="布莱德岛"><p class="art-item-caption">布莱德岛</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/temple.jpg" alt="寺庙"><p class="art-item-caption">寺庙</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/towers.jpg" alt="塔楼"><p class="art-item-caption">塔楼</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/peaceful_village.jpg" alt="宁静的村庄"><p class="art-item-caption">宁静的村庄</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/pillaring_build.jpg" alt="支柱式建造"><p class="art-item-caption">支柱式建造</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/small_mountain_village.jpg" alt="小山村"><p class="art-item-caption">小山村</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/cosy_setelement.jpg" alt="舒适的定居点"><p class="art-item-caption">舒适的定居点</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/ridge_sight_continuation.jpg" alt="山脊视野"><p class="art-item-caption">山脊视野</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="悬崖村续篇"><p class="art-item-caption">悬崖村续篇</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/mountain_villages.jpg" alt="山村"><p class="art-item-caption">山村</p></div>
+        <!-- Seamless loop clone set -->
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/mont_saint_michel.jpg" alt="圣米歇尔山"><p class="art-item-caption">圣米歇尔山</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="圣母百花大教堂"><p class="art-item-caption">圣母百花大教堂</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/rocky_citadel.jpg" alt="洛基城堡"><p class="art-item-caption">洛基城堡</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/steampunk_tower.jpg" alt="蒸汽朋克塔"><p class="art-item-caption">蒸汽朋克塔</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/medieval_tower.jpg" alt="中世纪塔"><p class="art-item-caption">中世纪塔</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/living_on_the_edge.jpg" alt="游走在边缘"><p class="art-item-caption">游走在边缘</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/mountain_palaces.jpg" alt="山间宫殿"><p class="art-item-caption">山间宫殿</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/french_village.jpg" alt="法国村庄"><p class="art-item-caption">法国村庄</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/carst_village.jpg" alt="卡斯特村"><p class="art-item-caption">卡斯特村</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/cliff_towers.jpg" alt="悬崖塔楼"><p class="art-item-caption">悬崖塔楼</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/medieval_house.jpg" alt="中世纪房屋"><p class="art-item-caption">中世纪房屋</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/medieval_cottage.jpg" alt="中世纪小屋"><p class="art-item-caption">中世纪小屋</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/on_the_cliffs.jpg" alt="在悬崖上"><p class="art-item-caption">在悬崖上</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/bled_island.jpg" alt="布莱德岛"><p class="art-item-caption">布莱德岛</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/temple.jpg" alt="寺庙"><p class="art-item-caption">寺庙</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/towers.jpg" alt="塔楼"><p class="art-item-caption">塔楼</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/peaceful_village.jpg" alt="宁静的村庄"><p class="art-item-caption">宁静的村庄</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/pillaring_build.jpg" alt="支柱式建造"><p class="art-item-caption">支柱式建造</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/small_mountain_village.jpg" alt="小山村"><p class="art-item-caption">小山村</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/cosy_setelement.jpg" alt="舒适的定居点"><p class="art-item-caption">舒适的定居点</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/ridge_sight_continuation.jpg" alt="山脊视野"><p class="art-item-caption">山脊视野</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="悬崖村续篇"><p class="art-item-caption">悬崖村续篇</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/mountain_villages.jpg" alt="山村"><p class="art-item-caption">山村</p></div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ── FOOTER BAR (MAKSART 2026) ── -->
+      <footer>
+    <div class="footer-editorial-grid">
+      <div class="footer-col">
+        <span class="footer-wordmark">MAKS ART</span>
+        <span class="footer-location">斯洛文尼亚，卢布尔雅那</span>
+        <a href="mailto:info@maksart.eu" class="footer-email-link">info@maksart.eu</a>
+        <p class="footer-shipping-note">博物馆级收藏铅笔版画 (140gsm) 与原作，采用藏家级防护包装配送至欧盟各地。</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">探索</span>
+        <ul class="footer-nav-list">
+          <li><a href="portfolio-zh.html" class="footer-nav-link">作品集</a></li>
+          <li><a href="over-the-years-zh.html" class="footer-nav-link">岁月留痕</a></li>
+          <li><a href="gallery-3d-zh.html" class="footer-nav-link">3D 画廊</a></li>
+          <li><a href="exhibitions-zh.html" class="footer-nav-link">展览</a></li>
+          <li><a href="process-zh.html" class="footer-nav-link">创作过程</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">收藏与联系</span>
+        <ul class="footer-nav-list">
+          <li><a href="shop-zh.html" class="footer-nav-link">版画与原作</a></li>
+          <li><a href="shop-zh.html#commissions-guide" class="footer-nav-link">专属定制</a></li>
+          <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">周边与卫衣商店 ↗</a></li>
+          <li><a href="https://www.instagram.com/maksart.eu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@max_ar.t" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <span class="footer-brand">© 2026 MAKS ART, 斯洛文尼亚，卢布尔雅那</span>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+
+
+
+
+<div class="VIpgJd-ZVi9od-aZ2wEe-wOHMyf"><div class="VIpgJd-ZVi9od-aZ2wEe-OiiCO"><svg xmlns="http://www.w3.org/2000/svg" class="VIpgJd-ZVi9od-aZ2wEe" width="96px" height="96px" viewBox="0 0 66 66"><circle class="VIpgJd-ZVi9od-aZ2wEe-Jt5cK" fill="none" stroke-width="6" stroke-linecap="round" cx="33" cy="33" r="30"></circle></svg></div></div></body>
+</html>

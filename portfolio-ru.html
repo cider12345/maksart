@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Maks Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="transitions.css">
+</head>
+<body>
+
+  <!-- -- NAV -- -->
+    <nav class="nav">
+    <a href="index-ru.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-ru.html" class="active">Портфолио</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-ru.html" class="active">Полное портфолио</a></li>
+            <li><a href="over-the-years-ru.html">Сквозь годы</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-ru.html">3D Галерея</a></li>
+        <li class="has-dropdown">
+          <a href="shop-ru.html">Магазин и заказы</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-ru.html">Принты и оригиналы</a></li>
+            <li><a href="shop-ru.html#commissions-guide">Индивидуальный заказ</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Мерч и худи ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-ru.html">Об авторе и выставки</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-ru.html">Выставки</a></li>
+            <li><a href="process-ru.html">Процесс рисования</a></li>
+            <li><a href="index-ru.html#about">Биография и контакты</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">RU ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-ru.html" class="active">Портфолио</a>
+    <a href="over-the-years-ru.html">Сквозь годы</a>
+    <a href="gallery-3d-ru.html">3D Галерея</a>
+    <a href="shop-ru.html">Магазин и заказы</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Мерч и худи (Магазин) ↗</a>
+    <a href="exhibitions-ru.html">Выставки</a>
+    <a href="process-ru.html">Процесс рисования</a>
+    <a href="index-ru.html#about">Биография и контакты</a>
+  </div>
+
+  <!-- -- PAGE HEADER -- -->
+  <header class="page-header">
+    <div class="page-header-frame">
+      <h1>Портфолио</h1>
+    </div>
+<p class="page-header-subtitle">Эти рисунки, за исключением «Средневековой башни» и «Горной деревни», выполнены в меньших форматах. Мне нравится работать с компактными форматами для подарков — они позволяют целиком погрузиться в детали и вдохнуть жизнь в каждый уголок листа.</p>
+    
+    <!-- Filters -->
+    
+    <div id="portfolioCategoryTabs" class="portfolio-category-tabs" role="tablist">
+      <button type="button" class="cat-tab-btn is-active" data-cat-tab="all" role="tab" aria-selected="true">
+        <span>Все работы</span>
+        <span class="cat-tab-count">44</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="architecture" role="tab" aria-selected="false">
+        <span>Реальная архитектура и памятники</span>
+        <span class="cat-tab-count">13</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="fantasy" role="tab" aria-selected="false">
+        <span>Фэнтезийные цитадели и деревни</span>
+        <span class="cat-tab-count">31</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="early" role="tab" aria-selected="false">
+        <span>Ранние работы (2019–2022)</span>
+        <span class="cat-tab-count">6</span>
+      </button>
+    </div>
+    <div class="portfolio-filters">
+      <div class="filter-group">
+        <label for="yearFilter">Год</label>
+        <div class="select-wrapper">
+          <select id="yearFilter">
+            <option value="all">Все годы</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label for="sizeFilter">Размер</label>
+        <div class="select-wrapper">
+          <select id="sizeFilter">
+            <option value="all">Все размеры</option>
+            <option value="large">Большой (≥ A3)</option>
+            <option value="medium">Средний (A4)</option>
+            <option value="small">Маленький / Миниатюра (≤ A5)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Empty state for zero filter results -->
+  <div class="portfolio-no-results" id="portfolioNoResults" style="display: none;">
+    <p class="no-results-title">Подходящих рисунков не найдено</p>
+    <p class="no-results-subtitle">Попробуйте изменить параметры фильтрации для поиска других работ.</p>
+  </div>
+
+  <!-- -- CATEGORY 1: Малые рисунки -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Малые рисунки</h2>
+      <span class="category-count">22 работы</span>
+    </div>
+    <div class="drawing-grid">
+      <!-- Peaceful Hamlet Continuation Series (I, II, III, IV) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_1-Continuation.jpg" alt="Мирный хутор – Продолжение I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Мирный хутор – Продолжение I</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%20%D1%85%D1%83%D1%82%D0%BE%D1%80%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20I&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Первая часть масштабной четырехчастной композиции деревни с множеством тонких деталей и элементов.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_2-Continuation.jpg" alt="Мирный хутор – Продолжение II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Мирный хутор – Продолжение II</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%20%D1%85%D1%83%D1%82%D0%BE%D1%80%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20II&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вторая часть большой четырехчастной композиции деревни со множеством деталей и элементов.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_3-Continuation.jpg" alt="Мирный хутор – Продолжение III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Мирный хутор – Продолжение III</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%20%D1%85%D1%83%D1%82%D0%BE%D1%80%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20III&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Третья часть большой четырехчастной композиции деревни со множеством деталей и элементов.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_4-Continuation.jpg" alt="Мирный хутор – Продолжение IV"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Мирный хутор – Продолжение IV</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%B8%D1%80%D0%BD%D1%8B%D0%B9%20%D1%85%D1%83%D1%82%D0%BE%D1%80%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20IV&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Заключительная часть большой четырехчастной композиции деревни с множеством деталей. Деревня завершается смотровой башней и обрывом.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Town Ruins Continuation Series (I, II, III) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_1-Continuation.jpg" alt="Руины города – Продолжение I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Руины города – Продолжение I</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%A0%D1%83%D0%B8%D0%BD%D1%8B%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20I&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Первая часть трехчастного рисунка разрушенной деревни, которую постепенно поглощает природа.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_2-Continuation.jpg" alt="Руины города – Продолжение II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Руины города – Продолжение II</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%A0%D1%83%D0%B8%D0%BD%D1%8B%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20II&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вторая часть трехчастного рисунка разрушенной деревни, которую медленно окутывает природа.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_3-Continuation.jpg" alt="Руины города – Продолжение III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Руины города – Продолжение III</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%A0%D1%83%D0%B8%D0%BD%D1%8B%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20III&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Заключительная часть трехчастного рисунка разрушенной деревни, зарастающей природой.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cliff Village Continuation Pair -->
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village.jpg" alt="Деревня на скале – Продолжение"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Деревня на скале – Продолжение</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%B0%D0%BB%D0%B5%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Фантазийный рисунок с обилием природных мотивов и трещин на крышах и постройках. Это первая часть диптиха деревни. Мне очень нравится создавать серии, продолжающие друг друга, ведь вместе они смотрятся особенно цельно.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="Вид на хребет – Продолжение"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Вид на хребет – Продолжение</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%92%D0%B8%D0%B4%20%D0%BD%D0%B0%20%D1%85%D1%80%D0%B5%D0%B1%D0%B5%D1%82%20%E2%80%93%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вторая часть деревни с еще одним мостом, ведущим к величественной церкви.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Small Drawings -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Abandoned_Village.jpg" alt="Заброшенная деревня"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Заброшенная деревня</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">11.5 × 6.1 cm (4.5 × 2.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%97%D0%B0%D0%B1%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Разрушенная деревня. Моей целью было передать спокойствие и тишину заброшенного места, зарастающего природой. В рисунке ощущается подлинное умиротворение.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Fishing_Island.jpg" alt="Рыбацкий остров"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Рыбацкий остров</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">14.5 × 8.5 cm (5.7 × 3.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%A0%D1%8B%D0%B1%D0%B0%D1%86%D0%BA%D0%B8%D0%B9%20%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вдохновлено крошечными островками с церквями в Которском заливе. Мне очень нравятся малые формы; уединенный домик и церковь на острове дарят ощущение покоя и свободы.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Galata_Tower.jpg" alt="Башня Галата"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Башня Галата</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">11.6 × 7.3 cm (4.6 × 2.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%91%D0%B0%D1%88%D0%BD%D1%8F%20%D0%93%D0%B0%D0%BB%D0%B0%D1%82%D0%B0&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Рисунок изображает башню Галата в Стамбуле. Это не вымышленная архитектура, а работа по фотографии.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Greek_Inspired_Village.jpg" alt="Деревня в греческом стиле"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Деревня в греческом стиле</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">12.0 × 9.5 cm (4.7 × 3.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%20%D0%B2%20%D0%B3%D1%80%D0%B5%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%BC%20%D1%81%D1%82%D0%B8%D0%BB%D0%B5&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вдохновлено деревнями греческих островов, в частности окрестностями Санторини. Маленькие ветряные мельницы, плоские крыши с трещинками и множеством деталей передают очарование Греции. На заднем плане виднеются горы Крита, которые очень редко видны с Санторини.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Hill_Citadel.jpg" alt="Цитадель на холме"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Цитадель на холме</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">11.0 × 8.5 cm (4.3 × 3.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%A6%D0%B8%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%BD%D0%B0%20%D1%85%D0%BE%D0%BB%D0%BC%D0%B5&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Изображает величественный замок на холме, возвышающийся над городом. Ниже виден второй холм, подчеркивающий масштаб замка по сравнению с обычными домами.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Japanese Cliff Settlement.jpg" alt="Японское поселение на скалах"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Японское поселение на скалах</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">13.5 × 8.2 cm (5.3 × 3.2 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BF%D0%BE%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%B0%D0%BB%D0%B0%D1%85&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Японское поселение на склоне с множеством миниатюрных элементов и деталей — от самого маленького кустика до целой пагоды.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Kaleidoscope_Of_Art.jpg" alt="Калейдоскоп искусства"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Калейдоскоп искусства</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">14.0 × 14.0 cm (5.5 × 5.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9A%D0%B0%D0%BB%D0%B5%D0%B9%D0%B4%D0%BE%D1%81%D0%BA%D0%BE%D0%BF%20%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Нечто новое: деревня, раскрывающаяся во всех направлениях наподобие калейдоскопа.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Machine.jpg" alt="Средневековая машина"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Средневековая машина</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">12.5 × 8.7 cm (4.9 × 3.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Средневековая архитектура, соединенная с продвинутой механикой, колесами и сложными механизмами.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Ornate_Window.jpg" alt="Готическое узорчатое окно"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Готическое узорчатое окно</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">14.0 × 8.0 cm (5.5 × 3.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%93%D0%BE%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D1%83%D0%B7%D0%BE%D1%80%D1%87%D0%B0%D1%82%D0%BE%D0%B5%20%D0%BE%D0%BA%D0%BD%D0%BE&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Рисунок готического окна со всеми проемами и деталями: от витражей до узоров на каменном обрамлении.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Murcia_Cathedral.jpg" alt="Собор в Мурсии"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Собор в Мурсии</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">13.0 × 9.0 cm (5.1 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%A1%D0%BE%D0%B1%D0%BE%D1%80%20%D0%B2%20%D0%9C%D1%83%D1%80%D1%81%D0%B8%D0%B8&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Художественное изображение собора в Мурсии, Испания.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/rocky_citadel.jpg" alt="Скальная цитадель"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Скальная цитадель</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2025</p>
+          <p class="drawing-meta">15.0 × 7.0 cm (5.9 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%A1%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%86%D0%B8%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Фантазийный рисунок с мотивами южноевропейского средневековья и средиземноморской архитектуры, где романский стиль переплетается с готикой. Динамичная композиция направляет взгляд к высшей точке деревни с церковью и дворцом.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/bled_island.jpg" alt="Остров Блед"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Остров Блед</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2025</p>
+          <p class="drawing-meta">12.0 × 7.0 cm (4.7 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%20%D0%91%D0%BB%D0%B5%D0%B4&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Знаменитый остров Блед в Словении в моем авторском стиле со множеством добавленных деталей.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/small_mountain_village.jpg" alt="Маленькая горная деревня"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Маленькая горная деревня</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">9.0 × 13.0 cm (3.5 × 5.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B0%D1%8F%20%D0%B3%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Очаровательное маленькое убежище, укрытое на горных склонах, полное уютных деталей.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 2: Средние рисунки -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Средние рисунки</h2>
+      <span class="category-count">9 работ</span>
+    </div>
+    <div class="drawing-grid drawing-grid--medium">
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Cascading_Cliffs.jpg" alt="Каскадные скалы"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Каскадные скалы</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9A%D0%B0%D1%81%D0%BA%D0%B0%D0%B4%D0%BD%D1%8B%D0%B5%20%D1%81%D0%BA%D0%B0%D0%BB%D1%8B&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Большая деревня на скале, соединенная длинным извилистым виадуком, с разнообразием построек и деталей — от природных текстур до мельчайших предметов. Над деревней возвышается величественная горная цепь.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Island_Kingdom.jpg" alt="Островное королевство"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Островное королевство</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">21.0 × 15.0 cm (8.3 × 5.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BD%D0%BE%D0%B5%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Свободный фантазийный рисунок, объединяющий средневековые, азиатские и европейские мотивы. У подножия расположен порт, а на самой вершине возвышается главный дворец, вдохновленный турецким зодчеством и собором Святой Софии.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Ljubljana_Postcard.jpg" alt="Открытка из Любляны"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Открытка из Любляны</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BA%D0%B0%20%D0%B8%D0%B7%20%D0%9B%D1%8E%D0%B1%D0%BB%D1%8F%D0%BD%D1%8B&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Прекрасный открыточный вид Любляны: площадь Прешерна с францисканской церковью Благовещения на фоне и знаменитым Тройным мостом Плечника.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Moorish_Palace.jpg" alt="Мавританский дворец"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Мавританский дворец</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%B0%D0%B2%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вдохновлено дворцами Испании, в частности Альгамброй со всеми ее величественными стенами и башнями.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/steampunk_tower.jpg" alt="Башня в стиле стимпанк"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Башня в стиле стимпанк</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">21.0 × 29.7 cm (8.3 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%91%D0%B0%D1%88%D0%BD%D1%8F%20%D0%B2%20%D1%81%D1%82%D0%B8%D0%BB%D0%B5%20%D1%81%D1%82%D0%B8%D0%BC%D0%BF%D0%B0%D0%BD%D0%BA&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Стимпанк-башня с технологиями XIX века. Башня состоит из трех ярусов: нижнего привода с колесами и шестернями, переходной части с домиками на мосту и верхнего главного зала в готическо-средневековом стиле.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/carst_village.jpg" alt="Деревня Карста"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Деревня Карста</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2021</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%20%D0%9A%D0%B0%D1%80%D1%81%D1%82%D0%B0&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вдохновлено карстовыми деревнями на холмах Словении. Каменные домики, балкончики и церковь на вершине холма — создано в подарок после поездки по словенскому Красу.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2022" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/french_village.jpg" alt="Вдохновлено французскими Альпами"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Вдохновлено французскими Альпами</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2022</p>
+          <p class="drawing-meta">21.0 × 12.0 cm (8.3 × 4.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%92%D0%B4%D0%BE%D1%85%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE%20%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8%D0%BC%D0%B8%20%D0%90%D0%BB%D1%8C%D0%BF%D0%B0%D0%BC%D0%B8&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Вдохновлено альпийскими деревнями Южной Франции, в особенности коммуной Саорж. Уютные домики, улочки с арками и мостиками, фонтаны, фонари и церковь, возвышающаяся над поселением.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_villages.jpg" alt="Горные деревни"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Горные деревни</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">29.7 × 18.0 cm (11.7 × 7.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%93%D0%BE%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B8&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Одно из самых масштабных поселений в моих работах: пять групп домов на отдельных утесах. В центре высятся собор и дворец, окруженные переходами, фонтанами и цветами на стенах.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Продано</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/peaceful_village.jpg" alt="Мирная деревня"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Мирная деревня</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">29.7 × 21.0 cm (11.7 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Продано — Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%B8%D1%80%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Мирный живописный уголок в горах, полный уюта, природных мотивов и тихих скрытых уголков.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 3: Большие рисунки -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Большие рисунки</h2>
+      <span class="category-count">5 работ</span>
+    </div>
+    <div class="drawing-grid drawing-grid--large">
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Продано</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="Санта-Мария-дель-Фьоре, Флоренция"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Санта-Мария-дель-Фьоре, Флоренция</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">29.7 × 42.0 cm (11.7 × 16.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Продано — Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%A1%D0%B0%D0%BD%D1%82%D0%B0-%D0%9C%D0%B0%D1%80%D0%B8%D1%8F-%D0%B4%D0%B5%D0%BB%D1%8C-%D0%A4%D1%8C%D0%BE%D1%80%D0%B5%2C%20%D0%A4%D0%BB%D0%BE%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Одна из важнейших моих работ, изображающая кафедральный собор во Флоренции. Шедевр раннего Ренессанса: грандиозный купол, фасад со множеством скульптур и большое окно-розетка.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Продано</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/mont_saint_michel.jpg" alt="Мон-Сен-Мишель, Франция"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Мон-Сен-Мишель, Франция</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2025</p>
+          <p class="drawing-meta">29.7 × 42.0 cm (11.7 × 16.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Продано — Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%9C%D0%BE%D0%BD-%D0%A1%D0%B5%D0%BD-%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C%2C%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Рисунок изображает Мон-Сен-Мишель во Франции с аббатством, возвышающимся над городом. Один из моих любимых готических памятников, вдохновивший многие последующие работы.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Vestigia.jpg" alt="Vestigia – «Когда перспектива встречается с искусством»"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Vestigia – «Когда перспектива встречается с искусством»</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2023</p>
+          <p class="drawing-meta">42.0 × 29.7 cm (16.5 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=Vestigia%20%E2%80%93%20%C2%AB%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BF%D0%B5%D1%80%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D1%81%20%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE%D0%BC%C2%BB&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Масштабная комплексная работа с монументальным собором в центре. Она отражает облик современных городов: смесь модернизма, памятников и разрушенных руин. Моей целью было передать тревогу и последствия потрясения, разделившего город. Отсюда и название 'Vestigia' — неизгладимые следы.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Цена договорная</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_tower.jpg" alt="Средневековая башня"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Средневековая башня</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">21.0 × 29.7 cm (8.3 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">В наличии, В раме, Цена договорная</span>
+              <a href="shop-ru.html?artwork=%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%B1%D0%B0%D1%88%D0%BD%D1%8F&type=original#inquiries" class="museum-acquire-link">Приобрести оригинал / принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Крупная работа с элементами стимпанка в свободной иллюстративной перспективе. Башня объединяет средневековые крыши, греческие колонны и романские окна.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/living_on_the_edge.jpg" alt="Жизнь на краю в золотом сечении"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Жизнь на краю в золотом сечении</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2023</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%96%D0%B8%D0%B7%D0%BD%D1%8C%20%D0%BD%D0%B0%20%D0%BA%D1%80%D0%B0%D1%8E%20%D0%B2%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%BC%20%D1%81%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B8&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Нарисовано с соблюдением пропорций золотого сечения. Показывает деревню, раскинувшуюся по всей долине, две части которой соединяет длинный мост. Внизу вдоль реки расположены фермерские угодья и церковь.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 4: Быстрые рисунки для души -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Быстрые рисунки для души</h2>
+      <span class="category-count">8 работ</span>
+    </div>
+    <div class="drawing-grid">
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_house.jpg" alt="Средневековый дом I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Средневековый дом I</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B4%D0%BE%D0%BC%20I&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Дом в средневековом стиле с множеством механизмов: с одной стороны колесный подъемник идет до самого верха, с другой — кран поднимает грузы в помещения.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/on_the_cliffs.jpg" alt="Ярусные башни на скалах"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Ярусные башни на скалах</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%AF%D1%80%D1%83%D1%81%D0%BD%D1%8B%D0%B5%20%D0%B1%D0%B0%D1%88%D0%BD%D0%B8%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%B0%D0%BB%D0%B0%D1%85&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Начавшись как средневековый набросок, рисунок быстро устремился ввысь ярусами маленьких этажей. На самой вершине — обсерватория и часы для наблюдения за звездами, а у края припаркован дирижабль.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_cottage.jpg" alt="Средневековый дом II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Средневековый дом II</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B4%D0%BE%D0%BC%20II&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Второй средневековый дом, который мне особенно нравится: здесь еще детальнее показана работа кранов и механизмов, а сбоку протянулась лестница до самой крыши.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/cliff_towers.jpg" alt="Башни на скалах"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Башни на скалах</p>
+          <p class="drawing-meta">Черная тушь, 140 г/м², 2023</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%91%D0%B0%D1%88%D0%BD%D0%B8%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%B0%D0%BB%D0%B0%D1%85&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Небольшие башни на высоких утесах, сочетающие европейское средневековье и китайские архитектурные традиции.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/pillaring_build.jpg" alt="Постройка на колоннах"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Постройка на колоннах</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%9F%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BB%D0%BE%D0%BD%D0%BD%D0%B0%D1%85&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Небольшой рисунок, представляющий богатое здание со множеством колонн и куполов.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/temple.jpg" alt="Храм"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Храм</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%A5%D1%80%D0%B0%D0%BC&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Ранняя работа, представляющая шестиярусный восточноазиатский храм с красивыми окнами.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/towers.jpg" alt="Башни"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Башни</p>
+          <p class="drawing-meta">Черная тушь, 140 г/м², 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%91%D0%B0%D1%88%D0%BD%D0%B8&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Небольшие башни на высоких утесах, сочетающие европейское средневековье и китайские архитектурные традиции.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">В раме,</span> <span class="sticker-value sticker-value--nfs">Не для продажи</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_palaces.jpg" alt="Горные дворцы"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Горные дворцы</p>
+          <p class="drawing-meta">Графит, 140 г/м², 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Частная коллекция</span>
+              <a href="shop-ru.html?artwork=%D0%93%D0%BE%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B2%D0%BE%D1%80%D1%86%D1%8B&type=print#inquiries" class="museum-acquire-link">Заказать архивный принт →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Посмотреть описание" data-hide-text="Скрыть описание">
+            <span>Посмотреть описание</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Ранний рисунок, изображающий дворцы на горных вершинах — одни уже завершенные, другие еще строящиеся.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- FOOTER -- -->
+      <!-- ── FOOTER BAR (MAKSART 2026) ── -->
+      <footer>
+    <div class="footer-editorial-grid">
+      <div class="footer-col">
+        <span class="footer-wordmark">MAKS ART</span>
+        <span class="footer-location">Любляна, Словения</span>
+        <a href="mailto:info@maksart.eu" class="footer-email-link">info@maksart.eu</a>
+        <p class="footer-shipping-note">Архивные графитовые принты (140gsm) и оригиналы в коллекционной упаковке с доставкой по ЕС.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Навигация</span>
+        <ul class="footer-nav-list">
+          <li><a href="portfolio-ru.html" class="footer-nav-link">Портфолио</a></li>
+          <li><a href="over-the-years-ru.html" class="footer-nav-link">Сквозь годы</a></li>
+          <li><a href="gallery-3d-ru.html" class="footer-nav-link">3D-галерея</a></li>
+          <li><a href="exhibitions-ru.html" class="footer-nav-link">Выставки</a></li>
+          <li><a href="process-ru.html" class="footer-nav-link">Процесс рисования</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Коллекция и связь</span>
+        <ul class="footer-nav-list">
+          <li><a href="shop-ru.html" class="footer-nav-link">Принты и оригиналы</a></li>
+          <li><a href="shop-ru.html#commissions-guide" class="footer-nav-link">Работы на заказ</a></li>
+          <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Мерч и худи ↗</a></li>
+          <li><a href="https://www.instagram.com/maksart.eu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@max_ar.t" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <span class="footer-brand">© 2026 MAKS ART, ЛЮБЛЯНА, СЛОВЕНИЯ</span>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+orders.json
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary screenshots, backups, and unreferenced large binaries
+temporary screenshots/
+backups/
+scratch/
+ideas/
+demo-transitions/
+promotional material/
+.claude/
+brand_assets/_original_png_backup/
+brand_assets/personal/Maks-Art.apk
+brand_assets/logo/logo_hero.mp4

@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maks Art — Studio | Galerije, Ljubljana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="transitions.css">
+      <style>
+    :root {
+      --white: #FFFFFF;
+      --sage: #EDF1EE;
+      --silver: #D4D8DC;
+      --slate: #525D66;
+      --ink: #181A18;
+      --accent: #1B3B2B;
+      --charcoal: #181A18;
+      --warm-white: #FFFFFF;
+      --paper: #EDF1EE;
+      --paper-card: #FFFFFF;
+      --line: #D4D8DC;
+      --muted: #525D66;
+      --fn-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --fn-serif: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    ::selection,
+    *::selection {
+      background-color: #EDF1EE !important;
+      color: #181A18 !important;
+    }
+
+    ::-moz-selection,
+    *::-moz-selection {
+      background-color: #EDF1EE !important;
+      color: #181A18 !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--fn-sans);
+      background: var(--white);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ── NAV (MINIMALIST 3-STATE GALLERY-GRADE HEADER) ────────────────── */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      transform: translateY(0);
+      z-index: 500;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      padding: 24px 52px;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid transparent;
+      border-radius: 0;
+      box-shadow: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      opacity: 1;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+                  padding 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-brand img {
+      height: 28px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      font-size: 10.5px;
+      letter-spacing: 0.03em0.16;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      color: var(--ink);
+      opacity: 0.78;
+      transition: opacity 0.22s ease;
+    }
+
+    .nav-links a:hover {
+      opacity: 1;
+    }
+
+    .nav-links a:focus-visible {
+      outline: 1px solid var(--ink);
+      outline-offset: 3px;
+      opacity: 1;
+    }
+
+    .nav-links .has-dropdown {
+      position: relative;
+    }
+
+    .nav-dropdown {
+      display: block;
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      background: var(--white);
+      border: 1px solid var(--silver);
+      border-radius: 2px;
+      min-width: 196px;
+      list-style: none;
+      padding: 6px;
+      z-index: 550;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      box-shadow: 0 12px 32px rgba(24, 26, 24, 0.06);
+      transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.22s;
+    }
+
+    .has-dropdown:hover .nav-dropdown,
+    .has-dropdown:focus-within .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .nav-dropdown li a {
+      display: block;
+      padding: 9px 18px;
+      font-size: 10px;
+      letter-spacing: 0.03em0.14;
+      text-transform: uppercase;
+      color: var(--ink);
+      opacity: 0.85;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, background 0.15s ease;
+    }
+
+    .nav-dropdown li a:hover {
+      opacity: 1;
+      background: var(--sage);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10.5px;
+      letter-spacing: 0.03em0.16;
+      text-transform: uppercase;
+      color: var(--ink);
+      border: none;
+      background: transparent;
+      padding: 4px 2px;
+      transition: opacity 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .lang-toggle:hover {
+      color: var(--accent);
+    }
+
+    .lang-toggle:focus-visible {
+      outline: 1px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 22px;
+      height: 16px;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .nav-toggle span {
+      display: block;
+      height: 1.5px;
+      width: 100%;
+      background: var(--ink);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .nav-toggle.is-active span:nth-child(1) {
+      transform: translateY(6.5px) rotate(45deg);
+    }
+
+    .nav-toggle.is-active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav-toggle.is-active span:nth-child(3) {
+      transform: translateY(-6.5px) rotate(-45deg);
+    }
+
+    .nav-toggle:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .nav-mobile-panel {
+      display: none;
+      flex-direction: column;
+      position: fixed;
+      top: 64px;
+      left: 12px;
+      right: 12px;
+      background: var(--white);
+      border: 1px solid var(--silver);
+      border-radius: 2px;
+      z-index: 199;
+      padding: 12px 20px 18px;
+    }
+
+    .nav-mobile-panel.is-open {
+      display: flex;
+    }
+
+    .nav-mobile-panel a {
+      padding: 12px 4px;
+      border-bottom: 1px solid var(--silver);
+      font-size: 11px;
+      letter-spacing: 0.03em0.14;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .nav-mobile-panel a:last-child {
+      border-bottom: none;
+    }
+
+    .nav-mobile-panel a.active {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* ── HERO (PURE CENTERED COMPOSITION — NO SIDE DRAWING) ─────────── */
+    .hero {
+      position: relative;
+      height: auto;
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 132px 32px 76px;
+      overflow: hidden;
+      background: var(--white);
+      border-bottom: 1px solid var(--silver);
+      text-align: center;
+    }
+
+    .hero-logo-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      width: 100%;
+      max-width: min(820px, 88vw);
+      margin: 0 auto 36px;
+      z-index: 2;
+      flex-shrink: 0;
+    }
+
+    .hero-bg,
+    .hero-logo-img {
+      position: relative;
+      inset: auto;
+      width: 100%;
+      height: auto;
+      max-width: min(820px, 88vw);
+      max-height: 300px;
+      aspect-ratio: 3 / 1;
+      object-fit: contain;
+      object-position: center center;
+      padding: 0;
+      margin: 0 auto;
+      opacity: 1;
+      visibility: visible;
+      z-index: 2;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      padding: 0 16px;
+      max-width: 680px;
+      text-align: center;
+    }
+
+    .hero-studio-title {
+      font-family: var(--fn-sans);
+      font-size: 10.5px;
+      letter-spacing: 0.03em0.28;
+      text-transform: uppercase;
+      color: var(--slate);
+      font-weight: 600;
+    }
+
+    .hero-tagline {
+      font-family: var(--fn-sans);
+      font-size: 15.5px;
+      font-weight: 400;
+      color: var(--ink);
+      max-width: 540px;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* ── ABOUT ───────────────────────────────────────── */
+    .section-about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .about-image {
+      overflow: hidden;
+      min-height: 560px;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .about-image:hover img {
+      transform: none;
+    }
+
+    .about-text {
+      padding: 80px 72px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--white);
+    }
+
+    .about-eyebrow {
+      font-size: 10px;
+      letter-spacing: 0.03em0.28;
+      text-transform: uppercase;
+      color: var(--slate);
+      margin-bottom: 30px;
+    }
+
+    .about-bio {
+      font-family: var(--fn-sans);
+      font-size: 15.5px;
+      line-height: 1.8;
+      font-style: normal;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .about-links-p {
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: var(--slate);
+      margin-bottom: 8px;
+    }
+
+    .about-links-p a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--silver);
+      transition: text-decoration-color 0.18s ease;
+    }
+
+    .about-links-p a:hover {
+      text-decoration-color: var(--ink);
+    }
+
+    .about-sig {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-left: 0;
+      margin-top: 8px;
+    }
+
+    .about-sig img {
+      height: 76px;
+      width: auto;
+      mix-blend-mode: multiply;
+      opacity: 0.88;
+    }
+
+    /* ── ART SCROLL ──────────────────────────────────── */
+    .section-art-scroll {
+      padding: 88px 0 88px 52px;
+      background: var(--white);
+      border-top: 1px solid var(--silver);
+    }
+
+    .art-scroll-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-right: 52px;
+      margin-bottom: 44px;
+    }
+
+    .art-scroll-title {
+      font-family: var(--fn-serif);
+      font-size: clamp(26px, 2.8vw, 38px);
+      font-weight: 400;
+      color: var(--ink);
+    }
+
+    .art-scroll-link {
+      font-size: 10px;
+      letter-spacing: 0.03em0.2;
+      text-transform: uppercase;
+      color: var(--slate);
+      border-bottom: 1px solid var(--silver);
+      padding-bottom: 2px;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .art-scroll-link:hover {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .art-scroll-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding-bottom: 16px;
+      padding-right: 52px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      cursor: grab;
+    }
+
+    .art-scroll-track:active {
+      cursor: grabbing;
+    }
+
+    .art-scroll-track::-webkit-scrollbar {
+      height: 2px;
+    }
+
+    .art-scroll-track::-webkit-scrollbar-track {
+      background: var(--silver);
+    }
+
+    .art-scroll-track::-webkit-scrollbar-thumb {
+      background: var(--slate);
+    }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: flex;
+      }
+
+      .section-about {
+        grid-template-columns: 1fr;
+      }
+
+      .about-image {
+        min-height: 360px;
+      }
+
+      .about-text {
+        padding: 48px 28px;
+      }
+
+      .section-art-scroll {
+        padding: 64px 0 64px 24px;
+      }
+
+      .art-scroll-head {
+        padding-right: 24px;
+      }
+
+      .art-scroll-track {
+        padding-right: 24px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="transitions.css">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+      <nav class="nav">
+    <a href="index-sl.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-sl.html">Portfolio</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-sl.html">Celoten portfolio</a></li>
+            <li><a href="over-the-years-sl.html">Skozi leta</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-sl.html">3D Galerija</a></li>
+        <li class="has-dropdown">
+          <a href="shop-sl.html">Trgovina in naročila</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-sl.html">Tiski in originali</a></li>
+            <li><a href="shop-sl.html#commissions-guide">Naročila po meri</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch in puloverji ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-sl.html">O umetniku in razstave</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-sl.html">Razstave</a></li>
+            <li><a href="process-sl.html">Postopek risanja</a></li>
+            <li><a href="index-sl.html#about">Predstavitev in kontakt</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">SL ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Preklopi meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-sl.html">Portfolio</a>
+    <a href="over-the-years-sl.html">Skozi leta</a>
+    <a href="gallery-3d-sl.html">3D Galerija</a>
+    <a href="shop-sl.html">Trgovina in naročila</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch in puloverji (Trgovina) ↗</a>
+    <a href="exhibitions-sl.html">Razstave</a>
+    <a href="process-sl.html">Postopek risanja</a>
+    <a href="index-sl.html#about">Predstavitev in kontakt</a>
+  </div>
+
+      <!-- ── HERO ── -->
+  <section class="hero">
+    <a href="index-sl.html" class="hero-logo-link" aria-label="Maks Art — Studio | Galerije, Ljubljana">
+      <img
+        class="hero-bg hero-logo-img is-visible"
+        src="brand_assets/logo/logo_banner.png"
+        width="3072"
+        height="1023"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+        alt="Maks Art — Studio | Galerije, Ljubljana"
+      >
+    </a>
+    <div class="hero-content">
+      <p class="hero-studio-title">Maks Art — Studio | Galerije, Ljubljana</p>
+      <p class="hero-tagline">Arhitekturne grafitne risbe in mikropikčasti domišljijski svetovi, stkani iz deset tisočev ročno postavljenih pik.</p>
+      <div class="hero-actions">
+        <a href="portfolio-sl.html" class="btn-gallery-primary">Raziščite celoten portfelj</a>
+        <a href="gallery-3d-sl.html" class="btn-gallery-secondary">3D Virtualna galerija</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT / INTRO ── -->
+  <section class="section-about" id="about">
+    <div class="about-image">
+      <img
+        src="brand_assets/personal/Maks and drawings.jpg"
+        alt="Maks s svojimi risbami"
+      >
+    </div>
+    <div class="about-text">
+      <p class="about-eyebrow">Predstavitev</p>
+      <div class="bio-beats-grid">
+        <div class="bio-beat-card">
+          <span class="bio-beat-label">Pristop in arhitekturna vizija</span>
+          <p class="about-bio">
+        Ime mi je Maks Kopač. Likovno ustvarjam že več kot dvanajst let, moj glavni medij pa je svinčnik, s katerim gradim izjemno premišljene in vizualno bogate svetove.
+      </p>
+          <p class="about-bio">
+        Moj umetniški slog je prepoznaven po prepletanju domišljijskih, fantazijskih motivov in realističnih upodobitev dejanskih stavb. Ker me močno privlačita arhitektura in njeni elementi, navdih črpam s številnih potovanj in ogledov stavb. Svoje delo gradim zelo svobodno, saj med risanjem sledim svojim mislim, sproti dodajam nove elemente in razvijam kompozicijo brez strogih vnaprejšnjih omejitev.
+      </p>
+        </div>
+        <div class="bio-beat-card">
+          <span class="bio-beat-label">Tehnika mikro-pikčanja</span>
+          <p class="about-bio">
+        Bistvo mojega ustvarjanja se skriva v ekstremnih detajlih. Medtem ko dela z razdalje delujejo celostno, se ob približevanju razkrijejo skrite podrobnosti in vedno več novih elementov. Dela nastajajo z desetinami tisočimi drobnih pikic, stotinami ur zbranosti in številnimi porabljenimi svinčniki. Skozi leta se je moj slog razvijal od začetnih preprostejših oblik do današnje izjemne natančnosti.
+      </p>
+        </div>
+        <div class="bio-beat-card">
+          <span class="bio-beat-label">Zbirateljstvo in novosti</span>
+          <p class="about-links-p">
+        Sledite mi na <a href="https://www.instagram.com/maksart.eu/">Instagramu</a> in <a href="https://www.youtube.com/@max_ar.t">YouTubu</a> za novosti in delo v nastajanju.<br>
+        Obiščite mojo <a href="shop-sl.html">Trgovino</a> in odkrijte izvirne risbe in tiske.
+      </p>
+        </div>
+      </div>
+      <div class="bio-cta-bar">
+        <a href="shop-sl.html" class="btn-gallery-primary">Originali in arhivski tiski</a>
+        <a href="shop-sl.html#commissions-guide" class="btn-gallery-secondary">Naroči delo po meri</a>
+      </div>
+      <p class="about-sig"><img src="brand_assets/personal/Maks_podpis.png" alt="Maksov podpis"></p>
+    </div>
+  </section>
+
+  <!-- ── EXHIBITIONS & LJUBLJANA STUDIO CREDIBILITY PROOF ── -->
+  <section class="section-credibility-proof" id="exhibitions-highlight">
+    <div class="credibility-inner">
+      <div class="credibility-copy">
+        <p class="credibility-eyebrow">Razstavna zgodovina in atelje, Ljubljana, Slovenija</p>
+        <h2 class="credibility-title">Razstave in galerijske predstavitve</h2>
+        <p class="credibility-desc">Od samostojnih razstav v Galeriji G+ do skupinskih predstavitev v Mestnem muzeju Ljubljana in Pionirskem domu — grafitna dela Maksa Kopača povezujejo intimno miniaturno natančnost in galerijski prostor.</p>
+        <a href="exhibitions-sl.html" class="btn-gallery-secondary">Ogled vseh razstav (2018–2026) →</a>
+      </div>
+      <div class="credibility-highlights">
+        <div class="credibility-stat-card">
+          <span class="credibility-stat-num">6</span>
+          <span class="credibility-stat-label">Samostojne in skupinske razstave</span>
+          <p class="credibility-stat-sub">Kurirane galerijske in muzejske predstavitve v Ljubljani (2018–2026).</p>
+        </div>
+        <div class="credibility-stat-card">
+          <span class="credibility-stat-num">Minitia</span>
+          <span class="credibility-stat-label">Samostojna razstava 2026</span>
+          <p class="credibility-stat-sub">Samostojna predstavitev arhitekturnih grafitnih originalov v Galeriji G+, Ljubljana.</p>
+        </div>
+        <div class="credibility-stat-card">
+          <span class="credibility-stat-num">140 g/m²</span>
+          <span class="credibility-stat-label">Arhivski grafitni standard</span>
+          <p class="credibility-stat-sub">Ročno pikčani originali, zaščiteni z UV-obstojnim arhivskim fiksativom.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ── ART SCROLL ── -->
+  <section class="section-art-scroll">
+    <div class="art-scroll-head">
+      <h2 class="art-scroll-title">Izbor del</h2>
+      <a href="portfolio-sl.html" class="art-scroll-link">Ogled celotnega portfolia</a>
+    </div>
+    <div class="art-scroll-wrapper">
+      <div class="art-scroll-track" id="artTrack">
+
+        <div class="art-item"><img src="brand_assets/portfolio/mont_saint_michel.jpg" alt="Mont Saint-Michel"><p class="art-item-caption">Mont Saint-Michel</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="Santa Maria del Fiore"><p class="art-item-caption">Santa Maria del Fiore</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/rocky_citadel.jpg" alt="Skalna citadela"><p class="art-item-caption">Skalna citadela</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/steampunk_tower.jpg" alt="Steampunk stolp"><p class="art-item-caption">Steampunk stolp</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/medieval_tower.jpg" alt="Srednjeveški stolp"><p class="art-item-caption">Srednjeveški stolp</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/living_on_the_edge.jpg" alt="Življenje na robu"><p class="art-item-caption">Življenje na robu</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/mountain_palaces.jpg" alt="Gorske palače"><p class="art-item-caption">Gorske palače</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/french_village.jpg" alt="Francoska vasica"><p class="art-item-caption">Francoska vasica</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/carst_village.jpg" alt="Kraška vas"><p class="art-item-caption">Kraška vas</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/cliff_towers.jpg" alt="Stolpi na pečini"><p class="art-item-caption">Stolpi na pečini</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/medieval_house.jpg" alt="Srednjeveška hiša"><p class="art-item-caption">Srednjeveška hiša</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/medieval_cottage.jpg" alt="Srednjeveška koča"><p class="art-item-caption">Srednjeveška koča</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/on_the_cliffs.jpg" alt="Na pečinah"><p class="art-item-caption">Na pečinah</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/bled_island.jpg" alt="Blejski otok"><p class="art-item-caption">Blejski otok</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/temple.jpg" alt="Tempelj"><p class="art-item-caption">Tempelj</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/towers.jpg" alt="Stolpi"><p class="art-item-caption">Stolpi</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/peaceful_village.jpg" alt="Mirna vas"><p class="art-item-caption">Mirna vas</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/pillaring_build.jpg" alt="Stavba na stebrih"><p class="art-item-caption">Stavba na stebrih</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/small_mountain_village.jpg" alt="Majhna gorska vas"><p class="art-item-caption">Majhna gorska vas</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/cosy_setelement.jpg" alt="Prijetna naselbina"><p class="art-item-caption">Prijetna naselbina</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/ridge_sight_continuation.jpg" alt="Razgled s grebena"><p class="art-item-caption">Razgled s grebena</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="Nadaljevanje vasi na pečini"><p class="art-item-caption">Nadaljevanje vasi na pečini</p></div>
+        <div class="art-item"><img src="brand_assets/portfolio/mountain_villages.jpg" alt="Gorske vasi"><p class="art-item-caption">Gorske vasi</p></div>
+        <!-- Seamless loop clone set -->
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/mont_saint_michel.jpg" alt="Mont Saint-Michel"><p class="art-item-caption">Mont Saint-Michel</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="Santa Maria del Fiore"><p class="art-item-caption">Santa Maria del Fiore</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/rocky_citadel.jpg" alt="Skalna citadela"><p class="art-item-caption">Skalna citadela</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/steampunk_tower.jpg" alt="Steampunk stolp"><p class="art-item-caption">Steampunk stolp</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/medieval_tower.jpg" alt="Srednjeveški stolp"><p class="art-item-caption">Srednjeveški stolp</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/living_on_the_edge.jpg" alt="Življenje na robu"><p class="art-item-caption">Življenje na robu</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/mountain_palaces.jpg" alt="Gorske palače"><p class="art-item-caption">Gorske palače</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/french_village.jpg" alt="Francoska vasica"><p class="art-item-caption">Francoska vasica</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/carst_village.jpg" alt="Kraška vas"><p class="art-item-caption">Kraška vas</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/cliff_towers.jpg" alt="Stolpi na pečini"><p class="art-item-caption">Stolpi na pečini</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/medieval_house.jpg" alt="Srednjeveška hiša"><p class="art-item-caption">Srednjeveška hiša</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/medieval_cottage.jpg" alt="Srednjeveška koča"><p class="art-item-caption">Srednjeveška koča</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/on_the_cliffs.jpg" alt="Na pečinah"><p class="art-item-caption">Na pečinah</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/bled_island.jpg" alt="Blejski otok"><p class="art-item-caption">Blejski otok</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/temple.jpg" alt="Tempelj"><p class="art-item-caption">Tempelj</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/towers.jpg" alt="Stolpi"><p class="art-item-caption">Stolpi</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/peaceful_village.jpg" alt="Mirna vas"><p class="art-item-caption">Mirna vas</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/pillaring_build.jpg" alt="Stavba na stebrih"><p class="art-item-caption">Stavba na stebrih</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/small_mountain_village.jpg" alt="Majhna gorska vas"><p class="art-item-caption">Majhna gorska vas</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/cosy_setelement.jpg" alt="Prijetna naselbina"><p class="art-item-caption">Prijetna naselbina</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/ridge_sight_continuation.jpg" alt="Razgled s grebena"><p class="art-item-caption">Razgled s grebena</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="Nadaljevanje vasi na pečini"><p class="art-item-caption">Nadaljevanje vasi na pečini</p></div>
+        <div class="art-item" aria-hidden="true"><img src="brand_assets/portfolio/mountain_villages.jpg" alt="Gorske vasi"><p class="art-item-caption">Gorske vasi</p></div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ── FOOTER BAR (MAKSART 2026) ── -->
+      <footer>
+    <div class="footer-editorial-grid">
+      <div class="footer-col">
+        <span class="footer-wordmark">MAKS ART</span>
+        <span class="footer-location">Ljubljana, Slovenija</span>
+        <a href="mailto:info@maksart.eu" class="footer-email-link">info@maksart.eu</a>
+        <p class="footer-shipping-note">Arhivski grafitni tiski (140gsm) in originali z varno zbirateljsko dostavo po celotni EU.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Raziskujte</span>
+        <ul class="footer-nav-list">
+          <li><a href="portfolio-sl.html" class="footer-nav-link">Portfelj</a></li>
+          <li><a href="over-the-years-sl.html" class="footer-nav-link">Skozi leta</a></li>
+          <li><a href="gallery-3d-sl.html" class="footer-nav-link">3D Galerija</a></li>
+          <li><a href="exhibitions-sl.html" class="footer-nav-link">Razstave</a></li>
+          <li><a href="process-sl.html" class="footer-nav-link">Proces risanja</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Zbirka in stik</span>
+        <ul class="footer-nav-list">
+          <li><a href="shop-sl.html" class="footer-nav-link">Tiski in originali</a></li>
+          <li><a href="shop-sl.html#commissions-guide" class="footer-nav-link">Naročila po meri</a></li>
+          <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Merch in puloverji ↗</a></li>
+          <li><a href="https://www.instagram.com/maksart.eu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@max_ar.t" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <span class="footer-brand">© 2026 MAKS ART, LJUBLJANA, SLOVENIJA</span>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+</body>
+</html>

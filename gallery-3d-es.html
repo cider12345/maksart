@@ -1,0 +1,597 @@
+<!DOCTYPE html><html lang="es" class=""><head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería Virtual 3D — Maks Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" as="script">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" as="script">
+  <link rel="preload" href="gallery-textures.js" as="script">
+  <link rel="preload" href="gallery-3d.js" as="script">
+  <style>
+    :root {
+      --ink: #181A18;
+      --charcoal: #181A18;
+      --warm-white: #FFFFFF;
+      --paper: #EDF1EE;
+      --paper-card: #FFFFFF;
+      --line: #D4D8DC;
+      --muted: #525D66;
+      --white: #FFFFFF;
+      --sage: #EDF1EE;
+      --silver: #D4D8DC;
+      --slate: #525D66;
+      --accent: #1B3B2B;
+      --fn-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --fn-serif:   'Cormorant Garamond', Georgia, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--fn-sans);
+      background: var(--warm-white);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      font-size: 14px;
+      line-height: 1.7;
+      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+
+    /* -- NAV (sticky overlay) -- */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 200;
+      background: rgba(248, 249, 250, 0.9);
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 52px;
+      height: 52px;
+    }
+    .nav-brand img { height: 28px; width: auto; }
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+      font-size: 11px;
+      letter-spacing: 0.03em0.15;
+      text-transform: uppercase;
+    }
+    .nav-links a { color: var(--charcoal); opacity: 0.65; transition: opacity 0.18s ease; }
+    .nav-links a:hover { opacity: 1; }
+    .nav-links a:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; opacity: 1; }
+    .nav-links a.active { opacity: 1; color: var(--ink); font-weight: 500; }
+
+    .nav-links .has-dropdown { position: relative; }
+    .nav-dropdown {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--warm-white);
+      border: 1px solid var(--line);
+      min-width: 160px;
+      list-style: none;
+      padding: 8px 0 6px;
+      z-index: 300;
+    }
+    .has-dropdown:hover .nav-dropdown { display: block; }
+    .nav-dropdown li a {
+      display: block;
+      padding: 9px 20px;
+      font-size: 10.5px;
+      letter-spacing: 0.03em0.14;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      opacity: 0.65;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, background 0.15s ease;
+    }
+    .nav-dropdown li a:hover { opacity: 1; background: var(--paper); }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .lang-toggle {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 0.03em0.18;
+      text-transform: uppercase;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      padding: 7px 14px;
+      transition: background 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .lang-toggle:hover { background: var(--ink); color: var(--warm-white); }
+    .lang-toggle:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 22px;
+      height: 16px;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+    .nav-toggle span {
+      display: block;
+      height: 1.5px;
+      width: 100%;
+      background: var(--ink);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .nav-toggle.is-active span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .nav-toggle.is-active span:nth-child(2) { opacity: 0; }
+    .nav-toggle.is-active span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+    .nav-toggle:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+    .nav-mobile-panel {
+      display: none;
+      flex-direction: column;
+      position: fixed;
+      top: 64px;
+      left: 0;
+      right: 0;
+      background: var(--warm-white);
+      border-bottom: 1px solid var(--line);
+      z-index: 199;
+      padding: 6px 24px 18px;
+    }
+    .nav-mobile-panel.is-open { display: flex; }
+    .nav-mobile-panel a {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+      letter-spacing: 0.03em0.14;
+      text-transform: uppercase;
+      color: var(--charcoal);
+    }
+    .nav-mobile-panel a:last-child { border-bottom: none; }
+    .nav-mobile-panel a.active { color: var(--ink); font-weight: 500; }
+
+    /* -- 3D CANVAS & CONTAINER -- */
+    #gallery-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100vh;
+      z-index: 1;
+      background: #FAFAFA;
+    }
+
+    #gallery-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Preloader */
+    #gallery-preloader {
+      position: absolute;
+      inset: 0;
+      background: var(--warm-white);
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      transition: opacity 0.5s ease;
+    }
+
+    .preloader-spinner {
+      width: 40px;
+      height: 40px;
+      border: 2px solid var(--line);
+      border-top-color: var(--ink);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    .preloader-text {
+      font-size: 11px;
+      letter-spacing: 0.03em0.2;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* HUD Help */
+    .gallery-hud-help {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(248, 249, 250, 0.85);
+      border: 1px solid var(--line);
+      padding: 10px 20px;
+      border-radius: 0;
+      font-size: 10px;
+      letter-spacing: 0.03em0.12;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      z-index: 100;
+      pointer-events: none;
+      white-space: nowrap;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      transition: opacity 0.3s ease;
+    }
+
+    /* Artwork inspect HUD */
+    .artwork-hud {
+      position: absolute;
+      right: 40px;
+      top: 110px;
+      width: 320px;
+      background: rgba(248, 249, 250, 0.9);
+      border: 1px solid var(--line);
+      padding: 30px 24px;
+      z-index: 150;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+      transform: translateX(380px);
+      transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.4s ease;
+      opacity: 0;
+    }
+
+    .artwork-hud.is-visible {
+      transform: translateX(0);
+      opacity: 1;
+    }
+
+    .hud-close {
+      align-self: flex-end;
+      background: none;
+      border: none;
+      font-size: 9px;
+      letter-spacing: 0.03em0.15;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 4px;
+      transition: color 0.15s ease;
+    }
+
+    .hud-close:hover {
+      color: var(--ink);
+    }
+
+    .hud-title {
+      font-family: var(--fn-serif);
+      font-size: 22px;
+      font-style: italic;
+      font-weight: 300;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .hud-meta {
+      font-size: 11px;
+      letter-spacing: 0.03em0.12;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .hud-dimensions {
+      font-size: 11px;
+      letter-spacing: 0.03em0.12;
+      text-transform: uppercase;
+      color: var(--charcoal);
+    }
+
+    .hud-actions {
+      margin-top: 8px;
+    }
+
+    /* Floating Return Button */
+    .hud-return {
+      position: absolute;
+      top: 110px;
+      left: 52px;
+      background: rgba(248, 249, 250, 0.85);
+      border: 1px solid var(--line);
+      padding: 10px 18px;
+      font-size: 10px;
+      letter-spacing: 0.03em0.15;
+      text-transform: uppercase;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .hud-return.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .hud-return:hover {
+      background: var(--ink);
+      color: var(--warm-white);
+      border-color: var(--ink);
+    }
+
+    .gallery-copyright {
+      position: absolute;
+      bottom: 24px;
+      left: 52px;
+      font-size: 9px;
+      letter-spacing: 0.03em0.12;
+      text-transform: uppercase;
+      color: var(--muted);
+      z-index: 100;
+      pointer-events: none;
+    }
+
+    /* -- LIGHTBOX -------------------------------------- */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(26,25,24,0.92);
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      cursor: zoom-out;
+    }
+    .lightbox.is-open { display: flex; }
+    .lightbox-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-width: 90vw;
+      max-height: 95vh;
+      gap: 20px;
+    }
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+      animation: lb-in 0.25s ease;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 24px;
+      right: 28px;
+      font-size: 11px;
+      letter-spacing: 0.03em0.2;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      cursor: pointer;
+      transition: color 0.18s ease;
+    }
+    .lightbox-close:hover { color: #fff; }
+    .lightbox-caption {
+      text-align: center;
+    }
+    .lightbox-caption-title {
+      font-family: var(--fn-serif);
+      font-size: 20px;
+      font-style: italic;
+      font-weight: 300;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 4px;
+    }
+    .lightbox-caption-meta {
+      font-size: 10px;
+      letter-spacing: 0.03em0.2;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+    }
+    @keyframes lb-in {
+      from { opacity: 0; transform: scale(0.96); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 900px) {
+      .nav { padding: 0 24px; }
+      .nav-links { display: none; }
+      .nav-toggle { display: flex; }
+      .gallery-copyright { display: none; }
+      .hud-return { left: 24px; top: 90px; }
+      .artwork-hud { right: 24px; left: 24px; top: auto; bottom: 80px; width: auto; transform: translateY(100px); }
+      .artwork-hud.is-visible { transform: translateY(0); }
+      .gallery-hud-help { width: 90%; white-space: normal; text-align: center; bottom: 20px; }
+    }
+
+    /* Visually hidden container for SEO image crawler indexation */
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+  </style>
+  <link rel="stylesheet" href="transitions.css">
+<link type="text/css" rel="stylesheet" charset="UTF-8" href="https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.zZZZhVqDDCw.L.W.O/am=BECAAQ/d=0/rs=AN8SPfreld5KM52lJgLi44qeAC03eRorPQ/m=el_main_css"><script type="text/javascript" charset="UTF-8" src="https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.sl.D0uldnZNkJQ.O/am=BECAAQ/d=1/ed=1/rs=AN8SPfrJXKySXnopdQzVIip0jJWpj-f-lg/m=el_main"></script></head>
+<body style="">
+
+  <!-- -- NAV -- -->
+      <nav class="nav">
+    <a href="index-es.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-es.html">Portafolio</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-es.html">Portafolio Completo</a></li>
+            <li><a href="over-the-years-es.html">A Través de los Años</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-es.html" class="active">Galería 3D</a></li>
+        <li class="has-dropdown">
+          <a href="shop-es.html">Tienda y Encargos</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-es.html">Impresiones y Originales</a></li>
+            <li><a href="shop-es.html#commissions-guide">Encargos a Medida</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch y Sudaderas ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-es.html">Sobre Mí y Exposiciones</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-es.html">Exposiciones</a></li>
+            <li><a href="process-es.html">Proceso de Dibujo</a></li>
+            <li><a href="index-es.html#about">Biografía y Contacto</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">ES ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú desplegable" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-es.html">Portafolio</a>
+    <a href="over-the-years-es.html">A Través de los Años</a>
+    <a href="gallery-3d-es.html" class="active">Galería 3D</a>
+    <a href="shop-es.html">Tienda y Encargos</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch y Sudaderas (Tienda) ↗</a>
+    <a href="exhibitions-es.html">Exposiciones</a>
+    <a href="process-es.html">Proceso de Dibujo</a>
+    <a href="index-es.html#about">Biografía y Contacto</a>
+  </div>
+
+  <!-- -- 3D SCENE CONTAINER -- -->
+  <div id="gallery-container">
+    <div id="gallery-preloader" style="opacity: 0; display: none;">
+      <div class="preloader-spinner"></div>
+      <div class="preloader-text">Cargando obras de arte: 100%</div>
+    </div>
+    
+    <button id="hud-return" class="hud-return">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      Volver a la galería
+    </button>
+
+    <div id="artwork-hud" class="artwork-hud">
+      <button id="hud-close" class="hud-close">✕ Cerrar</button>
+      <div class="hud-content">
+        <h2 id="hud-title" class="hud-title">Título</h2>
+        <p id="hud-meta" class="hud-meta">Grafito sobre papel, 2024</p>
+        <p id="hud-dimensions" class="hud-dimensions">21,0 × 29,7 cm</p>
+        <div class="hud-actions">
+          <button id="hud-zoom" class="btn-primary">Ver en detalle</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-hud-help" id="gallery-hud-help">
+      Arrastra el ratón para mirar alrededor — Haz clic en los anillos del suelo para moverte — Haz clic en los cuadros para verlos
+    </div>
+
+    <div class="gallery-copyright">
+      © 2026 Maks Art, Liubliana, Eslovenia
+    </div>
+
+    <canvas id="gallery-canvas" width="800" height="600" style="width: 800px; height: 600px;"></canvas>
+  </div>
+
+  <!-- Traditional Lightbox (re-used for View Close-up) -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightboxClose">Cerrar ✕</span>
+    <div class="lightbox-content">
+      <img class="lightbox-img" id="lightboxImg" alt="">
+      <div class="lightbox-caption">
+        <p class="lightbox-caption-title" id="lightboxTitle"></p>
+        <p class="lightbox-caption-meta" id="lightboxMeta"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Visually hidden images for Search Engine Optimization (SEO) crawler indexation -->
+  <div class="visually-hidden" aria-hidden="true">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/vestigia.jpg" alt="Vestigia — 'Cuando la perspectiva se encuentra con el arte', por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="Santa Maria Del Fiore, Florencia por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/mont_saint_michel.jpg" alt="Mont Saint Michel, Francia, por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/medieval_tower.jpg" alt="Torre medieval de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/living_on_the_edge.jpg" alt="Vivir al límite en la proporción áurea por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_villages.jpg" alt="Pueblos de montaña por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/steampunk_tower.jpg" alt="Torre Steampunk de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/carst_village.jpg" alt="Pueblo carfístico por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/french_village.jpg" alt="Inspirado en los Alpes franceses por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_palaces.jpg" alt="Palacios de montaña de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/rocky_citadel.jpg" alt="La ciudadela rocosa de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village.jpg" alt="Cliff Village de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="Cliff Village Continuación por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/medieval_house.jpg" alt="Casa medieval I de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/medieval_cottage.jpg" alt="Casa medieval II de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_towers.jpg" alt="Torres de acantilados de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/bled_island.jpg" alt="Isla de Bled por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/pillaring_build.jpg" alt="Construcción con pilares por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/temple.jpg" alt="Templo de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/towers.jpg" alt="Torres de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/peaceful_village.jpg" alt="Pueblo tranquilo de Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/small_mountain_village.jpg" alt="Pequeño pueblo de montaña por Maks Art">
+    <img loading="lazy" decoding="async" src="brand_assets/portfolio/on_the_cliffs.jpg" alt="Torres apiladas en los acantilados, de Maks Art.">
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="gallery-textures.js"></script>
+  <script src="gallery-3d.js"></script>
+  <script src="transitions.js"></script>
+
+
+<div class="VIpgJd-ZVi9od-aZ2wEe-wOHMyf"><div class="VIpgJd-ZVi9od-aZ2wEe-OiiCO"><svg xmlns="http://www.w3.org/2000/svg" class="VIpgJd-ZVi9od-aZ2wEe" width="96px" height="96px" viewBox="0 0 66 66"><circle class="VIpgJd-ZVi9od-aZ2wEe-Jt5cK" fill="none" stroke-width="6" stroke-linecap="round" cx="33" cy="33" r="30"></circle></svg></div></div></body>
+</html>

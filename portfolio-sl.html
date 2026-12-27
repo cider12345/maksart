@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Maks Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="transitions.css">
+</head>
+<body>
+
+  <!-- -- NAV -- -->
+      <nav class="nav">
+    <a href="index-sl.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-sl.html" class="active">Portfolio</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-sl.html" class="active">Celoten portfolio</a></li>
+            <li><a href="over-the-years-sl.html">Skozi leta</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-sl.html">3D Galerija</a></li>
+        <li class="has-dropdown">
+          <a href="shop-sl.html">Trgovina in naročila</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-sl.html">Tiski in originali</a></li>
+            <li><a href="shop-sl.html#commissions-guide">Naročila po meri</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch in puloverji ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-sl.html">O umetniku in razstave</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-sl.html">Razstave</a></li>
+            <li><a href="process-sl.html">Postopek risanja</a></li>
+            <li><a href="index-sl.html#about">Predstavitev in kontakt</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">SL ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Preklopi meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-sl.html" class="active">Portfolio</a>
+    <a href="over-the-years-sl.html">Skozi leta</a>
+    <a href="gallery-3d-sl.html">3D Galerija</a>
+    <a href="shop-sl.html">Trgovina in naročila</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch in puloverji (Trgovina) ↗</a>
+    <a href="exhibitions-sl.html">Razstave</a>
+    <a href="process-sl.html">Postopek risanja</a>
+    <a href="index-sl.html#about">Predstavitev in kontakt</a>
+  </div>
+
+  <!-- -- PAGE HEADER -- -->
+  <header class="page-header">
+    <div class="page-header-frame">
+      <h1>Portfolio</h1>
+    </div>
+<p class="page-header-subtitle">Te risbe, z izjemo Srednjeveškega stolpa in Gorske vasi, so narejene v manjših velikostih. Z manjšimi velikostmi za darila zelo rad delam — omogočajo mi, da se resnično poglobim v podrobnosti in poskrbim, da je vsak kotiček poln življenja.</p>
+    
+    <!-- Filtri -->
+    
+    <div id="portfolioCategoryTabs" class="portfolio-category-tabs" role="tablist">
+      <button type="button" class="cat-tab-btn is-active" data-cat-tab="all" role="tab" aria-selected="true">
+        <span>Vsa dela</span>
+        <span class="cat-tab-count">44</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="architecture" role="tab" aria-selected="false">
+        <span>Resnična arhitektura in znamenitosti</span>
+        <span class="cat-tab-count">13</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="fantasy" role="tab" aria-selected="false">
+        <span>Fantazijske citadele in vasi</span>
+        <span class="cat-tab-count">31</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="early" role="tab" aria-selected="false">
+        <span>Zgodnja dela (2019–2022)</span>
+        <span class="cat-tab-count">6</span>
+      </button>
+    </div>
+    <div class="portfolio-filters">
+      <div class="filter-group">
+        <label for="yearFilter">Leto</label>
+        <div class="select-wrapper">
+          <select id="yearFilter">
+            <option value="all">Vsa leta</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label for="sizeFilter">Velikost</label>
+        <div class="select-wrapper">
+          <select id="sizeFilter">
+            <option value="all">Vse velikosti</option>
+            <option value="large">Večje (≥ A3)</option>
+            <option value="medium">Srednje (A4)</option>
+            <option value="small">Manjše / Miniature (≤ A5)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Prazno stanje za nič rezultatov filtrov -->
+  <div class="portfolio-no-results" id="portfolioNoResults" style="display: none;">
+    <p class="no-results-title">Ni najdenih ujemajočih se risb</p>
+    <p class="no-results-subtitle">Poskusite prilagoditi filtre za ogled drugih del.</p>
+  </div>
+
+
+    <!-- -- CATEGORY 1: Manjše risbe -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Manjše risbe</h2>
+      <span class="category-count">22 del</span>
+    </div>
+    <div class="drawing-grid">
+      <!-- Peaceful Hamlet Continuation Series (I, II, III, IV) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_1-Continuation.jpg" alt="Mirni zaselek — nadaljevanje I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mirni zaselek — nadaljevanje I</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mirni%20zaselek%20%E2%80%94%20nadaljevanje%20I&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Prvi del velike štiridelne vasi z mnogo detajli in elementi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_2-Continuation.jpg" alt="Mirni zaselek — nadaljevanje II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mirni zaselek — nadaljevanje II</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mirni%20zaselek%20%E2%80%94%20nadaljevanje%20II&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Drugi del velike štiridelne vasi z mnogo detajli in elementi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_3-Continuation.jpg" alt="Mirni zaselek — nadaljevanje III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mirni zaselek — nadaljevanje III</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mirni%20zaselek%20%E2%80%94%20nadaljevanje%20III&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Tretji del velike štiridelne vasi z mnogo detajli in elementi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_4-Continuation.jpg" alt="Mirni zaselek — nadaljevanje IV"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mirni zaselek — nadaljevanje IV</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mirni%20zaselek%20%E2%80%94%20nadaljevanje%20IV&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Zadnji del velike štiridelne vasi z mnogo detajli in elementi. Vas se zaključi z opazovalnim stolpom in klifom.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Town Ruins Continuation Series (I, II, III) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_1-Continuation.jpg" alt="Mestne ruševine — nadaljevanje I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mestne ruševine — nadaljevanje I</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mestne%20ru%C5%A1evine%20%E2%80%94%20nadaljevanje%20I&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Prvi del trodelne risbe uničene vasi, ki jo narava počasi zarašča.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_2-Continuation.jpg" alt="Mestne ruševine — nadaljevanje II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mestne ruševine — nadaljevanje II</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mestne%20ru%C5%A1evine%20%E2%80%94%20nadaljevanje%20II&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Drugi del trodelne risbe uničene vasi, ki jo narava počasi zarašča.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_3-Continuation.jpg" alt="Mestne ruševine — nadaljevanje III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mestne ruševine — nadaljevanje III</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mestne%20ru%C5%A1evine%20%E2%80%94%20nadaljevanje%20III&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Zadnji del trodelne risbe uničene vasi, ki jo narava počasi zarašča.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cliff Village Continuation Pair -->
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village.jpg" alt="Vasica na pečini"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Vasica na pečini</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Vasica%20na%20pe%C4%8Dini&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Risba je domišljijska, a v njej je že več naravnih elementov in razpok na strehah ter stavbah. Je prvi del dvodelne vasi. Zelo všeč mi je ustvarjati slike, ki se nadaljujejo, saj mi je zelo všeč, ko si jih predstavljaš skupaj.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="Nadaljevanje vasi na pečini"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Nadaljevanje vasi na pečini</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Nadaljevanje%20vasi%20na%20pe%C4%8Dini&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Drugi del vasi, v katerem je še en most, ki se konča pri mogočni cerkvi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Small Drawings -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Abandoned_Village.jpg" alt="Zapuščena vas"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Zapuščena vas</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.5 × 6.1 cm (4.5 × 2.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Zapu%C5%A1%C4%8Dena%20vas&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Uničena vas, moj cilj je bil ujeti mirnost zapuščene vasi, ki jo zarašča narava. V risbi je res prisoten občutek mirnosti.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Fishing_Island.jpg" alt="Ribiški otok"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Ribiški otok</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.5 × 6.1 cm (4.5 × 2.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Ribi%C5%A1ki%20otok&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Inspiracija za ribiški otok so bili majhni otočki s cerkvami v Kotorju. Zelo so mi všeč majhne strukture, samotna hiška ter cerkev na otoku v meni obudita občutek mirnosti in svobode.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Galata_Tower.jpg" alt="Stolp Galata"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Stolp Galata</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">6.1 × 11.5 cm (2.4 × 4.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Stolp%20Galata&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Risba prikazuje stolp Galata v Istanbulu. Ni domišljijski, narejen je bil po sliki.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Greek_Inspired_Village.jpg" alt="Grško navdihnjena vas"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Grško navdihnjena vas</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.5 × 6.1 cm (4.5 × 2.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Gr%C5%A1ko%20navdihnjena%20vas&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Risba prikazuje vas, za katero so bile navdih vasi na grških otokih, specifično okolica Santorinija. Majhne vetrnice ter ravne strehe polne razpok ter podrobnosti dobro zajamejo grški čar. V ozadju so gore Krete, ki se jih iz Santorinija vidi zelo redko.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Hill_Citadel.jpg" alt="Hribovska citadela"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Hribovska citadela</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Hribovska%20citadela&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Slika prikazuje mogočen grad na hribu, ki se dviga nad mestom, pod njo je drugi hrib pri katerem se dobro vidi primerjava velikosti gradu in normalne hiše.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Japanese Cliff Settlement.jpg" alt="Japonska naselbina na pečini"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Japonska naselbina na pečini</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Japonska%20naselbina%20na%20pe%C4%8Dini&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Japonsko mesto na vzpetini, veliko majhnih elementov in podrobnosti od najmanjšega grmička do cele pagode.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Kaleidoscope_Of_Art.jpg" alt="Kalejdoskop umetnosti"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Kalejdoskop umetnosti</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">10.0 × 10.0 cm (3.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Kalejdoskop%20umetnosti&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Nekaj novega, vas v obliki kaleidoskopa v vse smeri.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Machine.jpg" alt="Srednjeveški stroj"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Srednjeveški stroj</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Srednjeve%C5%A1ki%20stroj&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Srednjeveška arhitektura, mešana z bolj sodobno tehnologijo, kolesa in kompleksne naprave.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Ornate_Window.jpg" alt="Gotsko okrašeno okno"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Gotsko okrašeno okno</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">6.6 × 11.2 cm (2.6 × 4.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Gotsko%20okra%C5%A1eno%20okno&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Risba gotskega okna z vsemi njegovimi odprtinami in detajli, od notranjega do vitraža do dekoracij na okviru.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Murcia_Cathedral.jpg" alt="Katedrala v Murcii"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Katedrala v Murcii</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">12.8 × 10.4 cm (5.0 × 4.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Katedrala%20v%20Murcii&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Upodobitev katedrale v Murcii v Španiji.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/rocky_citadel.jpg" alt="Skalna citadela"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Skalna citadela</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2025</p>
+          <p class="drawing-meta">15.0 × 7.0 cm (5.9 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Skalna%20citadela&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Domišljijska risba z elementi iz južnoevropske srednjeveške in mediteranske arhitekture, prepletajo se elementi romanskega sloga pa tudi nekaj gotskega. Slika je zelo razgibana in usmerja pogled v glavni del vasi, ki je najvišji s cerkvijo in palačo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/bled_island.jpg" alt="Blejski otok"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Blejski otok</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2025</p>
+          <p class="drawing-meta">12.0 × 7.0 cm (4.7 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Blejski%20otok&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Otok Bled v mojem stilu z mnogimi dodanimi detajli.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/small_mountain_village.jpg" alt="Majhna gorska vas"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Majhna gorska vas</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">9.0 × 13.0 cm (3.5 × 5.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Majhna%20gorska%20vas&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Prikupno majhno zavetje, ugnezdeno med gorskimi pobočji z mnogimi prijetnimi detajli.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 2: Srednje risbe -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Srednje risbe</h2>
+      <span class="category-count">9 del</span>
+    </div>
+    <div class="drawing-grid drawing-grid--medium">
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Cascading_Cliffs.jpg" alt="Kaskadne pečine"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Kaskadne pečine</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">20.1 × 15.0 cm (7.9 × 5.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Kaskadne%20pe%C4%8Dine&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Velika vas na klifu, ki jo povezuje dolg zavit viadukt, ima mnogo različnih stavb ter podrobnosti, od narave do najmanjših objektov. Nad vasjo se vije mogočna gorska veriga.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Island_Kingdom.jpg" alt="Otoško kraljestvo"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Otoško kraljestvo</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">20.1 × 15.0 cm (7.9 × 5.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Oto%C5%A1ko%20kraljestvo&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Slika, ki meša zelo veliko, svobodna domišljijska risba, notri so srednjeveški elementi, azijski elementi, evropski ... Spodaj je pristanišče, čisto na dnu vzpetine, čisto na vrhu pa glavna palača, za katero je bila navdih turška arhitektura, tudi Hagia Sofia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Ljubljana_Postcard.jpg" alt="Razglednica Ljubljane"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Razglednica Ljubljane</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">16.0 × 11.3 cm (6.3 × 4.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Razglednica%20Ljubljane&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Čudovita razglednica Ljubljane, Prešernov trg s Frančiškansko cerkvijo Marijinega oznanjenja v ozadju in Plečnikovim Tromostovjem.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Moorish_Palace.jpg" alt="Mavrska palača"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mavrska palača</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2026</p>
+          <p class="drawing-meta">15.2 × 10.0 cm (6.0 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Mavrska%20pala%C4%8Da&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Navdih za to risbo so bile palače v Španiji, specifično Alhambra z vsemi svojimi zidovi in stolpi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/steampunk_tower.jpg" alt="Steampunk stolp"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Steampunk stolp</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">21.0 × 29.7 cm (8.3 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Steampunk%20stolp&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Risba predstavlja stolp v Steampunk slogu, ki vključuje tehnologijo iz 19. stoletja. Je domišljijska risba. Stolp je sestavljen iz treh delov, spodnji pogonski del, kjer so kolesa in tehnologija, ki jih upravlja, potem je prehoden del in manjše hiše povezane z mostom in nazadnje še glavni zgornji del, kjer je glavna dvorana. Ima elemente srednjeveške arhitekture in gotskega sloga.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/carst_village.jpg" alt="Kraška vas"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Kraška vas</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2021</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Kra%C5%A1ka%20vas&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Za to sliko so bile moja velika inspiracija majhne kraške vasi na vzpetinah. Hišice s tisočimi kamenčki in čudovitimi balkoni in cerkev na vrhu vasi. Slika je nastala kot darilo po obisku slovenskega Krasa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2022" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/french_village.jpg" alt="Navdihnjeno po Francoskih Alpah"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Navdihnjeno po Francoskih Alpah</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2022</p>
+          <p class="drawing-meta">21.0 × 12.0 cm (8.3 × 4.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Navdihnjeno%20po%20Francoskih%20Alpah&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Navdih za to sliko so bile alpske vasi Južne Francije. Mirne hišice, ulice s podporniki in mostovi, mnogi vodnjaki, viseče lanterne in na vrhu čudovita cerkev, ki prevlada nad hišami. Za to vas specifično je bila inspiracija vas Saorge v južni Franciji.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_villages.jpg" alt="Gorske vasi"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Gorske vasi</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">29.7 × 18.0 cm (11.7 × 7.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Gorske%20vasi&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Ena največjih vasi, ki sem jih narisal, sestavljena je kar iz petih manjših skupin hiš na različnih klifih. Na sredini je mogočna katedrala ter glavna palača. Med hišami je mnogo prehodov, skriti vodnjaki, detajli, viseče rože iz zidov in še več.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Prodano</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/peaceful_village.jpg" alt="Mirna vas"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mirna vas</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">29.7 × 21.0 cm (11.7 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Prodano — Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Mirna%20vas&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Miren in slikovit kotiček gorskega sveta, poln topline, naravnih elementov in skritih kotičkov.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 3: Večje risbe -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Večje risbe</h2>
+      <span class="category-count">5 del</span>
+    </div>
+    <div class="drawing-grid drawing-grid--large">
+      <div class="drawing-card" data-year="2020" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Prodano</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="Santa Maria del Fiore, Firence"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Santa Maria del Fiore, Firence</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2020</p>
+          <p class="drawing-meta">42.0 × 29.7 cm (16.5 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Prodano — Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Santa%20Maria%20del%20Fiore%2C%20Firence&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Ena najpomembnejših risb, slika prikazuje mogočno glavno katedralo v Firencah. Je ena mojih najljubših del zgodnje renesanse. Zelo mi je všeč njena mogočna kupola in njeno veličastno pročelje z mnogimi kipi in veliko rozeto na sredini.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2020" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Prodano</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/mont_saint_michel.jpg" alt="Mont Saint-Michel, Francija"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mont Saint-Michel, Francija</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2020</p>
+          <p class="drawing-meta">42.0 × 29.7 cm (16.5 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Prodano — Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Mont%20Saint-Michel%2C%20Francija&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Risba prikazuje otok Svetega Mihaela v Franciji. Nad čudovitim mestom se dviga mogočen samostan. Je eno mojih najljubših gotskih del, ki je tudi zelo navdihnilo moje poznejše risbe, v katerih uporabljam te elemente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025 2026" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/vestigia.jpg" alt="Vestigia"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Vestigia — »Ko se perspektiva sreča z umetnostjo«</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2025/2026</p>
+          <p class="drawing-meta">70.0 × 50.0 cm (27.6 × 19.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Vestigia%20%E2%80%94%20%C2%BBKo%20se%20perspektiva%20sre%C4%8Da%20z%20umetnostjo%C2%AB&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Kompleksna, velika risba. V središču se nahaja monumentalna katedrala z mnogimi detajli. Slika prikazuje mesta danes. Mešanica modernih stavb, starejših stavb in pomembnih spomenikov, pa tudi na žalost uničene dele, razpad. Moj cilj je bil prikazati nek nemir, neko posledico nečesa hudega, ki je razdelilo mesto. Iz tukaj tudi naslov Vestigia, ki pomeni neke sledi, sledi, ki jih ne moraš izbrisati.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Cena po dogovoru</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_tower.jpg" alt="Srednjeveški stolp"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Srednjeveški stolp</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">29.7 × 42.0 cm (11.7 × 16.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Na voljo, Uokvirjeno, Cena po dogovoru</span>
+              <a href="shop-sl.html?artwork=Srednjeve%C5%A1ki%20stolp&type=original#inquiries" class="museum-acquire-link">Naroči original / tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Tudi risba z elementi steampunka, le da večja. Je v prosti, ilustrativni perspektivi. Stolp vsebuje različne arhitekturne elemente, od srednjeveških streh do grških stebrov in romanskih oken.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/living_on_the_edge.jpg" alt="Življenje na robu v zlatem rezu"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Življenje na robu v zlatem rezu</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2023</p>
+          <p class="drawing-meta">42.0 × 29.7 cm (16.5 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=%C5%BDivljenje%20na%20robu%20v%20zlatem%20rezu&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Slika je narisana v zlatem rezu. Predstavlja vas, razpotegnjeno čez celotno dolino, oba dela pa povezuje dolg most. Spodaj se nahajajo kmetovalske površine ob reki in cerkev.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 4: Hitre risbe za zabavo -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Hitre risbe za zabavo</h2>
+      <span class="category-count">8 del</span>
+    </div>
+    <div class="drawing-grid">
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_house.jpg" alt="Srednjeveška hiša I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Srednjeveška hiša I</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">8.0 × 11.0 cm (3.1 × 4.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Srednjeve%C5%A1ka%20hi%C5%A1a%20I&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Hiša v srednjeveškem slogu z mnogo dodatki in deli. Na strani je dvigalo, ki ga poganjajo kolesa čisto do vrha. Na drugi strani je žerjav, ki dviga najrazličnejše stvari do prostorov hiše.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/on_the_cliffs.jpg" alt="Stolpi na pečinah"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Stolpi na pečinah</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">9.0 × 9.0 cm (3.5 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Stolpi%20na%20pe%C4%8Dinah&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Slika, ki se je začela kot srednjeveška risba, a je hitro zašla iz srednjeveških streh v višino in v majhna nadstropja. Na skrajnem vrhu se nahaja observatorij in ura, za opazovanje zvezd. Na robu je parkiran blimp za prevoz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_cottage.jpg" alt="Srednjeveška hiša II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Srednjeveška hiša II</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">9.0 × 13.0 cm (3.5 × 5.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Srednjeve%C5%A1ka%20hi%C5%A1a%20II&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Druga srednjeveška hiša, ki mi je osebno bolj všeč, ima še bolj kompleksno prikazano tehnologijo in delovanje žerjavov. Zelo mi je všeč lestev na strani, ki gre čisto do vrha.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/cliff_towers.jpg" alt="Stolpi na pečini"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Stolpi na pečini</p>
+          <p class="drawing-meta">Črno črnilo, 140 g/m², 2024</p>
+          <p class="drawing-meta">9.0 × 13.0 cm (3.5 × 5.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Stolpi%20na%20pe%C4%8Dini&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Manjši stolpi na visokih pečinah v mešanih stilih, srednjeveški in kitajski arhitekturni slog.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/pillaring_build.jpg" alt="Stavba na stebrih"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Stavba na stebrih</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2024</p>
+          <p class="drawing-meta">9.0 × 13.0 cm (3.5 × 5.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Stavba%20na%20stebrih&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Manjša risba, ki predstavlja bogato stavbo z mnogimi stebri in kupolami.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2019" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/temple.jpg" alt="Tempelj"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Tempelj</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2019</p>
+          <p class="drawing-meta">6.0 × 8.0 cm (2.4 × 3.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Tempelj&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Starejša risba, ki predstavlja Azijski tempelj s šestimi nadstropji in čudovitimi okni. Navdih je bila arhitektura Vzhodne Azije.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/towers.jpg" alt="Stolpi"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Stolpi</p>
+          <p class="drawing-meta">Črno črnilo, 140 g/m², 2026</p>
+          <p class="drawing-meta">8.0 × 10.0 cm (3.1 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Stolpi&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Manjši stolpi na visokih pečinah v mešanih stilih, srednjeveški in kitajski arhitekturni slog.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Okvirjeno,</span> <span class="sticker-value sticker-value--nfs">Ni naprodaj</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_palaces.jpg" alt="Gorske palače"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Gorske palače</p>
+          <p class="drawing-meta">Grafit, 140 g/m², 2021</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Zasebna zbirka</span>
+              <a href="shop-sl.html?artwork=Gorske%20pala%C4%8De&type=print#inquiries" class="museum-acquire-link">Naroči arhivski tisk →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Glej opis" data-hide-text="Skrij opis">
+            <span>Glej opis</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Stara risba, prikazuje mnoge palače na različnih vzpetinah, nekatere cele, nekatere v gradnji.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- FOOTER -- -->
+      <!-- ── FOOTER BAR (MAKSART 2026) ── -->
+      <footer>
+    <div class="footer-editorial-grid">
+      <div class="footer-col">
+        <span class="footer-wordmark">MAKS ART</span>
+        <span class="footer-location">Ljubljana, Slovenija</span>
+        <a href="mailto:info@maksart.eu" class="footer-email-link">info@maksart.eu</a>
+        <p class="footer-shipping-note">Arhivski grafitni tiski (140gsm) in originali z varno zbirateljsko dostavo po celotni EU.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Raziskujte</span>
+        <ul class="footer-nav-list">
+          <li><a href="portfolio-sl.html" class="footer-nav-link">Portfelj</a></li>
+          <li><a href="over-the-years-sl.html" class="footer-nav-link">Skozi leta</a></li>
+          <li><a href="gallery-3d-sl.html" class="footer-nav-link">3D Galerija</a></li>
+          <li><a href="exhibitions-sl.html" class="footer-nav-link">Razstave</a></li>
+          <li><a href="process-sl.html" class="footer-nav-link">Proces risanja</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Zbirka in stik</span>
+        <ul class="footer-nav-list">
+          <li><a href="shop-sl.html" class="footer-nav-link">Tiski in originali</a></li>
+          <li><a href="shop-sl.html#commissions-guide" class="footer-nav-link">Naročila po meri</a></li>
+          <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Merch in puloverji ↗</a></li>
+          <li><a href="https://www.instagram.com/maksart.eu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@max_ar.t" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <span class="footer-brand">© 2026 MAKS ART, LJUBLJANA, SLOVENIJA</span>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+</body>
+</html>

@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Maks Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="transitions.css">
+</head>
+<body>
+
+  <!-- -- NAV -- -->
+    <nav class="nav">
+    <a href="index-fr.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-fr.html" class="active">Portfolio</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-fr.html" class="active">Portfolio Complet</a></li>
+            <li><a href="over-the-years-fr.html">Au Fil des Ans</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-fr.html">Galerie 3D</a></li>
+        <li class="has-dropdown">
+          <a href="shop-fr.html">Boutique & Commandes</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-fr.html">Tirages & Originaux</a></li>
+            <li><a href="shop-fr.html#commissions-guide">Commandes sur Mesure</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch & Hoodies ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-fr.html">À Propos & Expositions</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-fr.html">Expositions</a></li>
+            <li><a href="process-fr.html">Processus de Dessin</a></li>
+            <li><a href="index-fr.html#about">Biographie & Contact</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">FR ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Basculer le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-fr.html" class="active">Portfolio</a>
+    <a href="over-the-years-fr.html">Au Fil des Ans</a>
+    <a href="gallery-3d-fr.html">Galerie 3D</a>
+    <a href="shop-fr.html">Boutique & Commandes</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Merch & Hoodies (Boutique) ↗</a>
+    <a href="exhibitions-fr.html">Expositions</a>
+    <a href="process-fr.html">Processus de Dessin</a>
+    <a href="index-fr.html#about">Biographie & Contact</a>
+  </div>
+
+  <!-- -- PAGE HEADER -- -->
+  <header class="page-header">
+    <div class="page-header-frame">
+      <h1>Portfolio</h1>
+    </div>
+<p class="page-header-subtitle">Ces dessins, à l'exception de « Tour médiévale » et « Villages de montagne », sont réalisés dans des formats plus réduits. J'aime travailler sur des petits formats pour des cadeaux — ils me permettent de me consacrer pleinement aux détails et de faire en sorte que chaque recoin prenne vie.</p>
+    
+    <!-- Filters -->
+    
+    <div id="portfolioCategoryTabs" class="portfolio-category-tabs" role="tablist">
+      <button type="button" class="cat-tab-btn is-active" data-cat-tab="all" role="tab" aria-selected="true">
+        <span>Toutes les œuvres</span>
+        <span class="cat-tab-count">44</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="architecture" role="tab" aria-selected="false">
+        <span>Architecture réelle & Monuments</span>
+        <span class="cat-tab-count">13</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="fantasy" role="tab" aria-selected="false">
+        <span>Citadelles & Villages fantastiques</span>
+        <span class="cat-tab-count">31</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="early" role="tab" aria-selected="false">
+        <span>Premières œuvres (2019–2022)</span>
+        <span class="cat-tab-count">6</span>
+      </button>
+    </div>
+    <div class="portfolio-filters">
+      <div class="filter-group">
+        <label for="yearFilter">Année</label>
+        <div class="select-wrapper">
+          <select id="yearFilter">
+            <option value="all">Toutes les années</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label for="sizeFilter">Format</label>
+        <div class="select-wrapper">
+          <select id="sizeFilter">
+            <option value="all">Tous les formats</option>
+            <option value="large">Grand (≥ A3)</option>
+            <option value="medium">Moyen (A4)</option>
+            <option value="small">Petit / Miniature (≤ A5)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Empty state for zero filter results -->
+  <div class="portfolio-no-results" id="portfolioNoResults" style="display: none;">
+    <p class="no-results-title">Aucun dessin correspondant trouvé</p>
+    <p class="no-results-subtitle">Essayez d'ajuster vos filtres pour découvrir d'autres œuvres.</p>
+  </div>
+
+  <!-- -- CATEGORY 1: Petits dessins -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Petits dessins</h2>
+      <span class="category-count">22 œuvres</span>
+    </div>
+    <div class="drawing-grid">
+      <!-- Peaceful Hamlet Continuation Series (I, II, III, IV) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_1-Continuation.jpg" alt="Hameau paisible – Suite I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Hameau paisible – Suite I</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Hameau%20paisible%20%E2%80%93%20Suite%20I&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La première partie d'une grande suite de village en quatre volets, riche en détails et éléments architecturaux.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_2-Continuation.jpg" alt="Hameau paisible – Suite II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Hameau paisible – Suite II</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Hameau%20paisible%20%E2%80%93%20Suite%20II&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La deuxième partie de la grande suite de village en quatre volets, riche en détails et éléments.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_3-Continuation.jpg" alt="Hameau paisible – Suite III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Hameau paisible – Suite III</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Hameau%20paisible%20%E2%80%93%20Suite%20III&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La troisième partie de la grande suite de village en quatre volets, riche en détails et éléments.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_4-Continuation.jpg" alt="Hameau paisible – Suite IV"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Hameau paisible – Suite IV</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Hameau%20paisible%20%E2%80%93%20Suite%20IV&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La dernière partie de la grande suite de village en quatre volets, riche en détails. Le village se termine par une tour d'observation et une falaise.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Town Ruins Continuation Series (I, II, III) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_1-Continuation.jpg" alt="Ruines de la ville – Suite I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Ruines de la ville – Suite I</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Ruines%20de%20la%20ville%20%E2%80%93%20Suite%20I&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La première partie d'un triptyque représentant un village en ruines, lentement envahi et reconquis par la nature.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_2-Continuation.jpg" alt="Ruines de la ville – Suite II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Ruines de la ville – Suite II</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Ruines%20de%20la%20ville%20%E2%80%93%20Suite%20II&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La deuxième partie du triptyque d'un village en ruines, lentement reconquis par la nature.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_3-Continuation.jpg" alt="Ruines de la ville – Suite III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Ruines de la ville – Suite III</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Ruines%20de%20la%20ville%20%E2%80%93%20Suite%20III&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La dernière partie du triptyque d'un village en ruines, lentement recouvert par la nature.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cliff Village Continuation Pair -->
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village.jpg" alt="Village sur la falaise – Suite"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Village sur la falaise – Suite</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Village%20sur%20la%20falaise%20%E2%80%93%20Suite&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Un dessin imaginaire intégrant davantage d'éléments naturels et de fissures sur les toits et les bâtiments. Il s'agit du premier volet d'un village en deux parties. J'adore créer des œuvres continues, car leur association offre une perspective fascinante.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="Vue sur la crête – Suite"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Vue sur la crête – Suite</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Vue%20sur%20la%20cr%C3%AAte%20%E2%80%93%20Suite&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La deuxième partie du village, comprenant un autre pont qui aboutit à une église majestueuse.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Small Drawings -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Abandoned_Village.jpg" alt="Village abandonné"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Village abandonné</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.5 × 6.1 cm (4.5 × 2.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Village%20abandonn%C3%A9&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Un village en ruines où mon objectif était de capturer la quiétude d'un lieu abandonné et reconquis par la nature. Le dessin dégage une véritable sensation de sérénité.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Fishing_Island.jpg" alt="Île de pêcheurs"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Île de pêcheurs</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">14.5 × 8.5 cm (5.7 × 3.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=%C3%8Ele%20de%20p%C3%AAcheurs&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Inspiré par les petits îlots et leurs églises dans la baie de Kotor. J'apprécie particulièrement les petites structures ; la maisonnette isolée et l'église sur l'île m'inspirent un sentiment de paix et de liberté.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Galata_Tower.jpg" alt="Tour de Galata"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Tour de Galata</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.6 × 7.3 cm (4.6 × 2.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Tour%20de%20Galata&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Ce dessin représente la tour de Galata à Istanbul. Il n'est pas imaginaire mais réalisé d'après une photographie de référence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Greek_Inspired_Village.jpg" alt="Village d'inspiration grecque"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Village d'inspiration grecque</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">12.0 × 9.5 cm (4.7 × 3.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Village%20d'inspiration%20grecque&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Inspiré des villages des îles grecques, particulièrement des environs de Santorin. Petits moulins à vent et toits plats aux textures fissurées capturent tout le charme grec. À l'arrière-plan se dessinent les montagnes de Crète, que l'on n'aperçoit que très rarement depuis Santorin.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Hill_Citadel.jpg" alt="Citadelle sur la colline"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Citadelle sur la colline</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">11.0 × 8.5 cm (4.3 × 3.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Citadelle%20sur%20la%20colline&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Représente un château imposant juché sur une colline dominant la ville, avec une seconde colline en contrebas illustrant le contraste saisissant d'échelle entre la forteresse et les maisons ordinaires.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Japanese Cliff Settlement.jpg" alt="Établissement japonais sur falaise"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Établissement japonais sur falaise</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">13.5 × 8.2 cm (5.3 × 3.2 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=%C3%89tablissement%20japonais%20sur%20falaise&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une colonie japonaise à flanc de falaise, foisonnant de détails délicats, du plus minuscule buisson jusqu'à la pagode tout entière.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Kaleidoscope_Of_Art.jpg" alt="Kaléidoscope d'art"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Kaléidoscope d'art</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">14.0 × 14.0 cm (5.5 × 5.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Kal%C3%A9idoscope%20d'art&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une exploration inédite : un village qui se déploie et rayonne dans toutes les directions à la manière d'un kaléidoscope.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Machine.jpg" alt="Machine médiévale"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Machine médiévale</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">12.5 × 8.7 cm (4.9 × 3.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Machine%20m%C3%A9di%C3%A9vale&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Architecture médiévale fusionnée avec une mécanique avancée, des roues imposantes et des dispositifs complexes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Ornate_Window.jpg" alt="Fenêtre gothique ouvragée"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Fenêtre gothique ouvragée</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">14.0 × 8.0 cm (5.5 × 3.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Fen%C3%AAtre%20gothique%20ouvrag%C3%A9e&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Étude détaillée d'une baie gothique, mettant en valeur ses ouvertures, ses vitraux et les riches ornements de son encadrement en pierre.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Murcia_Cathedral.jpg" alt="Cathédrale de Murcie"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Cathédrale de Murcie</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">13.0 × 9.0 cm (5.1 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Cath%C3%A9drale%20de%20Murcie&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Représentation architecturale de la cathédrale de Murcie en Espagne.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/rocky_citadel.jpg" alt="Citadelle rocheuse"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Citadelle rocheuse</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2025</p>
+          <p class="drawing-meta">15.0 × 7.0 cm (5.9 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Citadelle%20rocheuse&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Un dessin fantastique inspiré de l'architecture médiévale et méditerranéenne d'Europe du Sud, entremêlant style roman et touches gothiques. La composition très dynamique guide le regard vers le sommet du village, couronné par l'église et le palais.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/bled_island.jpg" alt="Île de Bled"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Île de Bled</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2025</p>
+          <p class="drawing-meta">12.0 × 7.0 cm (4.7 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=%C3%8Ele%20de%20Bled&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">La célèbre île de Bled en Slovénie réinterprétée dans mon style personnel, enrichie de nombreux détails minutieux.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/small_mountain_village.jpg" alt="Petit village de montagne"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Petit village de montagne</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">9.0 × 13.0 cm (3.5 × 5.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Petit%20village%20de%20montagne&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Un charmant petit havre de paix niché sur les pentes de la montagne, riche en détails chaleureux.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 2: Dessins moyens -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Dessins moyens</h2>
+      <span class="category-count">9 œuvres</span>
+    </div>
+    <div class="drawing-grid drawing-grid--medium">
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Cascading_Cliffs.jpg" alt="Falaises en cascade"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Falaises en cascade</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Falaises%20en%20cascade&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Un grand village perché sur une falaise, relié par un long viaduc sinueux, présentant une diversité de bâtisses et de détails minutieux, de la nature aux plus infimes objets. Une imposante chaîne de montagnes se dresse au-dessus.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Island_Kingdom.jpg" alt="Royaume insulaire"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Royaume insulaire</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">21.0 × 15.0 cm (8.3 × 5.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Royaume%20insulaire&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une œuvre imaginaire foisonnante qui mêle influences médiévales, asiatiques et européennes. Un port s'étend au pied de la pente, tandis que le sommet accueille un grand palais inspiré de l'architecture ottomane et de Sainte-Sophie.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Ljubljana_Postcard.jpg" alt="Carte postale de Ljubljana"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Carte postale de Ljubljana</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Carte%20postale%20de%20Ljubljana&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une vue postale de Ljubljana : la place Prešeren avec l'église franciscaine de l'Annonciation en arrière-plan et le célèbre Triple Pont de Plečnik.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Moorish_Palace.jpg" alt="Palais maure"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Palais maure</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Palais%20maure&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Inspiré par les palais d'Espagne, en particulier l'Alhambra avec l'ensemble de ses remparts et de ses tours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/steampunk_tower.jpg" alt="Tour Steampunk"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Tour Steampunk</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">21.0 × 29.7 cm (8.3 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Tour%20Steampunk&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une tour Steampunk imaginaire intégrant des technologies du XIXe siècle. L'édifice se compose de trois niveaux : la base motrice avec ses engrenages, une section intermédiaire reliant de petites maisons par un pont, et la grande salle supérieure aux accents gothiques et médiévaux.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/carst_village.jpg" alt="Village du Karst"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Village du Karst</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2021</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Village%20du%20Karst&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Inspiré par les villages perchés du Karst slovène. Des maisons en pierres sèches aux mille détails, de charmants balcons et une église au sommet, créé en cadeau après une visite du Karst.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2022" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/french_village.jpg" alt="Inspiré par les Alpes françaises"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Inspiré par les Alpes françaises</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2022</p>
+          <p class="drawing-meta">21.0 × 12.0 cm (8.3 × 4.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Inspir%C3%A9%20par%20les%20Alpes%20fran%C3%A7aises&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Inspiré par les villages alpins du sud de la France, et tout particulièrement par le village perché de Saorge. Ruelles étayées, ponts, fontaines, lanternes suspendues et une église dominant majestueusement les maisons.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_villages.jpg" alt="Villages de montagne"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Villages de montagne</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">29.7 × 18.0 cm (11.7 × 7.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Villages%20de%20montagne&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">L'une des plus vastes compositions que j'ai dessinées, rassemblant cinq groupes d'habitations perchés sur des falaises distinctes. Une imposante cathédrale et le palais principal s'élèvent au centre, entourés de passages secrets, fontaines et fleurs suspendues.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Vendu</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/peaceful_village.jpg" alt="Village paisible"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Village paisible</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">29.7 × 21.0 cm (11.7 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Vendu — Collection privée</span>
+              <a href="shop-fr.html?artwork=Village%20paisible&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Un havre de paix pittoresque niché dans les montagnes, empreint de douceur, d'éléments naturels et de recoins secrets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 3: Grands dessins -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Grands dessins</h2>
+      <span class="category-count">5 œuvres</span>
+    </div>
+    <div class="drawing-grid drawing-grid--large">
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Vendu</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="Santa Maria del Fiore, Florence"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Santa Maria del Fiore, Florence</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">29.7 × 42.0 cm (11.7 × 16.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Vendu — Collection privée</span>
+              <a href="shop-fr.html?artwork=Santa%20Maria%20del%20Fiore%2C%20Florence&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">L'un de mes dessins les plus importants, représentant la majestueuse cathédrale de Florence. Une de mes œuvres favorites de la première Renaissance, avec son immense coupole, sa façade ornée de statues et sa grande rosace.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>Vendu</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/mont_saint_michel.jpg" alt="Mont Saint-Michel, France"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Mont Saint-Michel, France</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2025</p>
+          <p class="drawing-meta">29.7 × 42.0 cm (11.7 × 16.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Vendu — Collection privée</span>
+              <a href="shop-fr.html?artwork=Mont%20Saint-Michel%2C%20France&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Représente le Mont-Saint-Michel en France, où la monumentale abbaye s'élève au-dessus du village historique. L'une de mes œuvres gothiques préférées, source d'inspiration majeure pour mes créations ultérieures.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Vestigia.jpg" alt="Vestigia – « Quand la perspective rencontre l'art »"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Vestigia – « Quand la perspective rencontre l'art »</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2023</p>
+          <p class="drawing-meta">42.0 × 29.7 cm (16.5 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Vestigia%20%E2%80%93%20%C2%AB%20Quand%20la%20perspective%20rencontre%20l'art%20%C2%BB&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une œuvre vaste et complexe articulée autour d'une cathédrale monumentale. Elle reflète la ville contemporaine, mêlant architectures modernes, monuments anciens et ruines fracturées. Mon but était de traduire une tension, les séquelles d'une rupture. D'où le titre 'Vestigia' : des empreintes indélébiles que l'on ne peut effacer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">Prix sur demande</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_tower.jpg" alt="Tour médiévale"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Tour médiévale</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">21.0 × 29.7 cm (8.3 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">Disponible, Encadré, Prix sur demande</span>
+              <a href="shop-fr.html?artwork=Tour%20m%C3%A9di%C3%A9vale&type=original#inquiries" class="museum-acquire-link">Acquérir original / tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une composition de grand format aux motifs Steampunk réalisée dans une perspective libre et illustrative. La tour combine toitures médiévales, colonnes grecques et baies romanes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/living_on_the_edge.jpg" alt="Vivre au bord du gouffre selon le nombre d'or"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Vivre au bord du gouffre selon le nombre d'or</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2023</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Vivre%20au%20bord%20du%20gouffre%20selon%20le%20nombre%20d'or&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Composé selon le nombre d'or. L'œuvre illustre un village s'étendant à travers une vaste vallée, dont les deux versants sont reliés par un long pont. En contrebas s'étendent des terres agricoles le long du fleuve et une église.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 4: Dessins rapides pour le plaisir -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">Dessins rapides pour le plaisir</h2>
+      <span class="category-count">8 œuvres</span>
+    </div>
+    <div class="drawing-grid">
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_house.jpg" alt="Maison médiévale I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Maison médiévale I</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Maison%20m%C3%A9di%C3%A9vale%20I&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une demeure médiévale enrichie de mécanismes : d'un côté, un monte-charge entraîné par des engrenages monte jusqu'au toit ; de l'autre, une grue hisse toutes sortes de cargaisons dans les pièces supérieures.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/on_the_cliffs.jpg" alt="Tours superposées sur les falaises"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Tours superposées sur les falaises</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Tours%20superpos%C3%A9es%20sur%20les%20falaises&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Débuté comme un croquis médiéval, ce dessin s'est rapidement élancé vers les hauteurs en petits étages superposés. Au sommet trônent un observatoire astronomique et une horloge, tandis qu'un dirigeable est amarré au bord.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_cottage.jpg" alt="Maison médiévale II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Maison médiévale II</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Maison%20m%C3%A9di%C3%A9vale%20II&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une de mes maisons médiévales préférées, dotée d'une machinerie de grues encore plus complexe et d'une échelle vertigineuse longeant la façade jusqu'au faîte du toit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/cliff_towers.jpg" alt="Tours sur la falaise"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Tours sur la falaise</p>
+          <p class="drawing-meta">Encre noire, 140 g/m², 2023</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Tours%20sur%20la%20falaise&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">De fines tours perchées sur de hautes falaises, mêlant architecture médiévale européenne et influences traditionnelles chinoises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/pillaring_build.jpg" alt="Construction sur piliers"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Construction sur piliers</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Construction%20sur%20piliers&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Un dessin de petit format représentant un édifice somptueux orné de multiples colonnades et de coupoles élégantes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/temple.jpg" alt="Temple"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Temple</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Temple&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une œuvre antérieure représentant un temple d'Asie orientale à six niveaux doté de fenêtres magnifiquement ajourées.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/towers.jpg" alt="Tours"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Tours</p>
+          <p class="drawing-meta">Encre noire, 140 g/m², 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Tours&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">De fines tours perchées sur de hautes falaises, mêlant architecture médiévale européenne et influences traditionnelles chinoises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">Encadré,</span> <span class="sticker-value sticker-value--nfs">Non disponible</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_palaces.jpg" alt="Palais de montagne"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Palais de montagne</p>
+          <p class="drawing-meta">Graphite, 140 g/m², 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">Collection privée</span>
+              <a href="shop-fr.html?artwork=Palais%20de%20montagne&type=print#inquiries" class="museum-acquire-link">Commander un tirage →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="Voir la description" data-hide-text="Masquer la description">
+            <span>Voir la description</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">Une œuvre de jeunesse représentant plusieurs palais étagés sur des crêtes rocheuses, certains achevés, d'autres en pleine construction.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- FOOTER -- -->
+      <!-- ── FOOTER BAR (MAKSART 2026) ── -->
+      <footer>
+    <div class="footer-editorial-grid">
+      <div class="footer-col">
+        <span class="footer-wordmark">MAKS ART</span>
+        <span class="footer-location">Ljubljana, Slovénie</span>
+        <a href="mailto:info@maksart.eu" class="footer-email-link">info@maksart.eu</a>
+        <p class="footer-shipping-note">Tirages d’archives au graphite (140gsm) et originaux expédiés sous emballage collectionneur dans toute l’UE.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Explorer</span>
+        <ul class="footer-nav-list">
+          <li><a href="portfolio-fr.html" class="footer-nav-link">Portfolio</a></li>
+          <li><a href="over-the-years-fr.html" class="footer-nav-link">Au fil des ans</a></li>
+          <li><a href="gallery-3d-fr.html" class="footer-nav-link">Galerie 3D</a></li>
+          <li><a href="exhibitions-fr.html" class="footer-nav-link">Expositions</a></li>
+          <li><a href="process-fr.html" class="footer-nav-link">Processus de dessin</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Collectionner & Contact</span>
+        <ul class="footer-nav-list">
+          <li><a href="shop-fr.html" class="footer-nav-link">Tirages & Originaux</a></li>
+          <li><a href="shop-fr.html#commissions-guide" class="footer-nav-link">Commandes sur mesure</a></li>
+          <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Merch & Hoodies ↗</a></li>
+          <li><a href="https://www.instagram.com/maksart.eu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@max_ar.t" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <span class="footer-brand">© 2026 MAKS ART, LJUBLJANA, SLOVÉNIE</span>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+</body>
+</html>

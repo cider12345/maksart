@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Процесс рисования — Maks Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="process.css">
+  <link rel="stylesheet" href="transitions.css">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+    <nav class="nav">
+    <a href="index-ru.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-ru.html">Портфолио</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-ru.html">Полное портфолио</a></li>
+            <li><a href="over-the-years-ru.html">Сквозь годы</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-ru.html">3D Галерея</a></li>
+        <li class="has-dropdown">
+          <a href="shop-ru.html">Магазин и заказы</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-ru.html">Принты и оригиналы</a></li>
+            <li><a href="shop-ru.html#commissions-guide">Индивидуальный заказ</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Мерч и худи ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-ru.html" class="active">Об авторе и выставки</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-ru.html">Выставки</a></li>
+            <li><a href="process-ru.html" class="active">Процесс рисования</a></li>
+            <li><a href="index-ru.html#about">Биография и контакты</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">RU ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Переключить меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-ru.html">Портфолио</a>
+    <a href="over-the-years-ru.html">Сквозь годы</a>
+    <a href="gallery-3d-ru.html">3D Галерея</a>
+    <a href="shop-ru.html">Магазин и заказы</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">Мерч и худи (Магазин) ↗</a>
+    <a href="exhibitions-ru.html">Выставки</a>
+    <a href="process-ru.html" class="active">Процесс рисования</a>
+    <a href="index-ru.html#about">Биография и контакты</a>
+  </div>
+
+  <!-- ── PAGE HEADER ── -->
+  <header class="page-header">
+    <div class="page-header-frame">
+      <h1>Процесс рисования</h1>
+    </div>
+<p class="page-header-subtitle">Как линии оживают — от первого штриха на чистой бумаге до финального защитного лака.</p>
+  </header>
+
+  <!-- ── STICKY PROCESS PHASE BAR ── -->
+  <div class="process-prog-wrapper">
+    <nav class="process-prog-bar" aria-label="Этапы процесса">
+      <a href="#phase-vision" class="phase-chip is-active" data-phase="phase-vision">
+        <span class="phase-chip-dot"></span>
+        <span>Видение</span>
+      </a>
+      <a href="#phase-structure" class="phase-chip" data-phase="phase-structure">
+        <span class="phase-chip-dot"></span>
+        <span>Контуры и сетка</span>
+      </a>
+      <a href="#phase-anatomy" class="phase-chip" data-phase="phase-anatomy">
+        <span class="phase-chip-dot"></span>
+        <span>8 стадий создания</span>
+      </a>
+      <a href="#phase-video" class="phase-chip" data-phase="phase-video">
+        <span class="phase-chip-dot"></span>
+        <span>Видео процесса</span>
+      </a>
+      <a href="#phase-sealing" class="phase-chip" data-phase="phase-sealing">
+        <span class="phase-chip-dot"></span>
+        <span>Фиксация</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- ── PHASE 01: INTRO ── -->
+  <section class="section-intro" id="phase-vision">
+    <div class="intro-text-card">
+<h2 class="intro-heading">Как это начинается: Без эскиза, только чистое рисование.</h2>
+      <div class="intro-body">
+        <p>Я думаю, вполне понятно, как создается искусство. Но не все начинается с эскиза, некоторые работы не начинаются даже с заранее продуманной идеи.</p>
+        <p>Конечно, реалистичные рисунки исторических памятников требуют точных референсов для воссоздания классической гармонии.</p>
+        <p>Но мои воображаемые архитектурные пейзажи начинаются на совершенно чистом листе. Без предварительного наброска появляется первая линия, затем вторая, и вскоре в сознании материализуются образы — я вижу город перед собой и рисую интуитивно.</p>
+        <p>Рисунок полностью захватывает внимание, и часы пролетают незаметно.</p>
+      </div>
+    </div>
+    <div class="intro-media-frame zoomable" data-caption="Завершенная оригинальная работа — Maks Art">
+      <div class="intro-media-inner">
+        <img src="brand_assets/drawing_process/img-10.jpg" alt="Завершенный рисунок — Maks Art" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PULL QUOTE ── -->
+  <div class="section-quote">
+    <p class="quote-text">«Проводится первая линия, затем вторая, и вскоре мой разум начинает материализовать идеи — я вижу рисунок перед собой и творю интуитивно.»</p>
+    <p class="quote-attr">— Maks Art</p>
+  </div>
+
+  <!-- ── PHASE 02: METHOD ── -->
+  <section class="section-method" id="phase-structure">
+    <div class="method-media-frame zoomable" data-caption="Городские рисунки — фаза контуров и расстановки окон">
+      <div class="method-media-inner">
+        <img src="brand_assets/drawing_process/img-11.jpg" alt="Городские рисунки — фаза контура" loading="lazy">
+      </div>
+    </div>
+    <div class="method-text-card">
+<h2 class="method-heading">Для городских рисунков я сначала создаю общую структуру.</h2>
+      <p class="method-body">
+        Я размещаю объемы зданий, башни и ритмику окон. Когда геометрия выстроена, начинается кропотливый процесс нанесения микроскопических деталей на каждый фасад.
+      </p>
+      <p class="method-body">
+        Это требует колоссального терпения и десятков часов сосредоточенной работы.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── PHASE 03: 8-STAGE PROGRESSIVE ANATOMY ── -->
+  <section class="section-steps" id="phase-anatomy">
+    <div class="steps-header">
+<h2 class="steps-title">Шаг за шагом</h2>
+      <p class="steps-subtitle">От белого листа к гипердетализированному шедевру</p>
+    </div>
+
+    <div class="steps-grid">
+      <!-- Step 01 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 01</span>
+          <span class="step-tag">Белая бумага & Базовый горизонт</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Белая бумага & Базовый горизонт">
+          <img src="brand_assets/drawing_process/img-12.jpg" alt="Процесс рисования — шаг 1" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Step 02 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 02</span>
+          <span class="step-tag">Главные структурные оси</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Главные структурные оси">
+          <img src="brand_assets/drawing_process/img-13.jpg" alt="Процесс рисования — шаг 2" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Step 03 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 03</span>
+          <span class="step-tag">Силуэты & Высотные доминанты</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Силуэты & Высотные доминанты">
+          <img src="brand_assets/drawing_process/img-14.jpg" alt="Процесс рисования — шаг 3" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Step 04 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 04</span>
+          <span class="step-tag">Ритмы окон & Фасадные сетки</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Ритмы окон & Фасадные сетки">
+          <img src="brand_assets/drawing_process/img-15.jpg" alt="Процесс рисования — шаг 4" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Step 05 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 05</span>
+          <span class="step-tag">Орнаментика & Линии кровель</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Орнаментика & Линии кровель">
+          <img src="brand_assets/drawing_process/img-16.jpg" alt="Процесс рисования — шаг 5" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Step 06 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 06</span>
+          <span class="step-tag">Первые графитные тени</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Первые графитные тени">
+          <img src="brand_assets/drawing_process/img-17.jpg" alt="Процесс рисования — шаг 6" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Step 07 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 07</span>
+          <span class="step-tag">Атмосферная глубина & Тени</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Атмосферная глубина & Тени">
+          <img src="brand_assets/drawing_process/img-18.jpg" alt="Процесс рисования — шаг 7" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Step 08 -->
+      <div class="step-card">
+        <div class="step-card-header">
+          <span class="step-num-badge">Шаг 08</span>
+          <span class="step-tag">Финальные микродетали & Текстуры</span>
+        </div>
+        <div class="step-media-inner zoomable" data-caption="Финальные микродетали & Текстуры">
+          <img src="brand_assets/drawing_process/img-19.jpg" alt="Процесс рисования — шаг 8" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PHASE 04: CINEMA DEMONSTRATION ── -->
+  <section class="section-video" id="phase-video">
+<h2 class="video-title">Посмотрите, как рисунок оживает в реальном времени</h2>
+    <div class="video-theater-frame">
+      <iframe
+        src="https://www.youtube.com/embed/BRxtki_TOYE"
+        title="Maks Art — Видео процесса рисования"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <a href="https://www.youtube.com/shorts/BRxtki_TOYE" class="video-link" target="_blank" rel="noopener">
+      <span>Смотреть на YouTube</span>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+    </a>
+  </section>
+
+  <!-- ── PHASE 05: ARCHIVAL PRESERVATION ── -->
+  <section class="section-closing" id="phase-sealing">
+    <div class="closing-card">
+<p class="closing-body">«В самом конце каждый готовый рисунок покрывается архивным графитным фиксатором.»</p>
+      <div class="closing-note-box">
+        <div class="closing-note-line"></div>
+        <span>Музейная защита от выцветания и УФ-лучей</span>
+        <div class="closing-note-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+      <!-- ── FOOTER BAR (MAKSART 2026) ── -->
+      <footer>
+    <div class="footer-editorial-grid">
+      <div class="footer-col">
+        <span class="footer-wordmark">MAKS ART</span>
+        <span class="footer-location">Любляна, Словения</span>
+        <a href="mailto:info@maksart.eu" class="footer-email-link">info@maksart.eu</a>
+        <p class="footer-shipping-note">Архивные графитовые принты (140gsm) и оригиналы в коллекционной упаковке с доставкой по ЕС.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Навигация</span>
+        <ul class="footer-nav-list">
+          <li><a href="portfolio-ru.html" class="footer-nav-link">Портфолио</a></li>
+          <li><a href="over-the-years-ru.html" class="footer-nav-link">Сквозь годы</a></li>
+          <li><a href="gallery-3d-ru.html" class="footer-nav-link">3D-галерея</a></li>
+          <li><a href="exhibitions-ru.html" class="footer-nav-link">Выставки</a></li>
+          <li><a href="process-ru.html" class="footer-nav-link">Процесс рисования</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">Коллекция и связь</span>
+        <ul class="footer-nav-list">
+          <li><a href="shop-ru.html" class="footer-nav-link">Принты и оригиналы</a></li>
+          <li><a href="shop-ru.html#commissions-guide" class="footer-nav-link">Работы на заказ</a></li>
+          <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">Мерч и худи ↗</a></li>
+          <li><a href="https://www.instagram.com/maksart.eu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@max_ar.t" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <span class="footer-brand">© 2026 MAKS ART, ЛЮБЛЯНА, СЛОВЕНИЯ</span>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+</body>
+</html>

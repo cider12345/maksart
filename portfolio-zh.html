@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1V9HYTF0Q7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-1V9HYTF0Q7');
+    gtag('config', 'AW-18444382363');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品集 — Maks Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="transitions.css">
+</head>
+<body>
+
+  <!-- -- NAV -- -->
+    <nav class="nav">
+    <a href="index-zh.html" class="nav-brand">
+      <img src="brand_assets/logo/logo_menu_nb.png" alt="Maks Art">
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="portfolio-zh.html" class="active">作品集</a>
+          <ul class="nav-dropdown">
+            <li><a href="portfolio-zh.html" class="active">完整作品集</a></li>
+            <li><a href="over-the-years-zh.html">历年作品</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery-3d-zh.html">3D画廊</a></li>
+        <li class="has-dropdown">
+          <a href="shop-zh.html">商店与定制</a>
+          <ul class="nav-dropdown">
+            <li><a href="shop-zh.html">版画与原画</a></li>
+            <li><a href="shop-zh.html#commissions-guide">专属定制委托</a></li>
+            <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">周边与卫衣商店 ↗</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="exhibitions-zh.html">关于与展览</a>
+          <ul class="nav-dropdown">
+            <li><a href="exhibitions-zh.html">展览记录</a></li>
+            <li><a href="process-zh.html">绘画过程</a></li>
+            <li><a href="index-zh.html#about">艺术家简介与联系</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <a href="javascript:void(0)" class="lang-toggle" role="button" aria-label="Languages">ZH ▾</a>
+      <button class="nav-toggle" id="navToggle" aria-label="切换菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-panel" id="navMobilePanel">
+    <a href="portfolio-zh.html" class="active">作品集</a>
+    <a href="over-the-years-zh.html">历年作品</a>
+    <a href="gallery-3d-zh.html">3D画廊</a>
+    <a href="shop-zh.html">商店与定制</a>
+    <a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer">周边与卫衣商店 ↗</a>
+    <a href="exhibitions-zh.html">展览记录</a>
+    <a href="process-zh.html">绘画过程</a>
+    <a href="index-zh.html#about">艺术家简介与联系</a>
+  </div>
+
+  <!-- -- PAGE HEADER -- -->
+  <header class="page-header">
+    <div class="page-header-frame">
+      <h1>作品集</h1>
+    </div>
+<p class="page-header-subtitle">除《中世纪高塔》和《崇山村落》外，这些画作均采用较小画幅创作。我尤其喜爱以精致的小画幅作为赠礼——这让我能全情倾注于微末细节，使每一处角落都充满盎然生机。</p>
+    
+    <!-- Filters -->
+    
+    <div id="portfolioCategoryTabs" class="portfolio-category-tabs" role="tablist">
+      <button type="button" class="cat-tab-btn is-active" data-cat-tab="all" role="tab" aria-selected="true">
+        <span>全部作品</span>
+        <span class="cat-tab-count">44</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="architecture" role="tab" aria-selected="false">
+        <span>真实建筑与地标</span>
+        <span class="cat-tab-count">13</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="fantasy" role="tab" aria-selected="false">
+        <span>奇幻城堡与村落</span>
+        <span class="cat-tab-count">31</span>
+      </button>
+      <button type="button" class="cat-tab-btn" data-cat-tab="early" role="tab" aria-selected="false">
+        <span>早期作品 (2019–2022)</span>
+        <span class="cat-tab-count">6</span>
+      </button>
+    </div>
+    <div class="portfolio-filters">
+      <div class="filter-group">
+        <label for="yearFilter">年份</label>
+        <div class="select-wrapper">
+          <select id="yearFilter">
+            <option value="all">全部年份</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label for="sizeFilter">尺寸</label>
+        <div class="select-wrapper">
+          <select id="sizeFilter">
+            <option value="all">全部尺寸</option>
+            <option value="large">大型 (≥ A3)</option>
+            <option value="medium">中型 (A4)</option>
+            <option value="small">小型 / 微缩 (≤ A5)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Empty state for zero filter results -->
+  <div class="portfolio-no-results" id="portfolioNoResults" style="display: none;">
+    <p class="no-results-title">未找到匹配的画作</p>
+    <p class="no-results-subtitle">尝试调整筛选条件以探索其他作品。</p>
+  </div>
+
+  <!-- -- CATEGORY 1: 小型画作 -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">小型画作</h2>
+      <span class="category-count">22 幅作品</span>
+    </div>
+    <div class="drawing-grid">
+      <!-- Peaceful Hamlet Continuation Series (I, II, III, IV) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_1-Continuation.jpg" alt="宁静山村 – 续篇 I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">宁静山村 – 续篇 I</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%AE%81%E9%9D%99%E5%B1%B1%E6%9D%91%20%E2%80%93%20%E7%BB%AD%E7%AF%87%20I&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">大型四联村庄画作的第一部分，包含大量细腻的建筑细节与元素。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_2-Continuation.jpg" alt="宁静山村 – 续篇 II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">宁静山村 – 续篇 II</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%AE%81%E9%9D%99%E5%B1%B1%E6%9D%91%20%E2%80%93%20%E7%BB%AD%E7%AF%87%20II&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">大型四联村庄画作的第二部分，拥有丰富的细节与元素。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_3-Continuation.jpg" alt="宁静山村 – 续篇 III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">宁静山村 – 续篇 III</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%AE%81%E9%9D%99%E5%B1%B1%E6%9D%91%20%E2%80%93%20%E7%BB%AD%E7%AF%87%20III&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">大型四联村庄画作的第三部分，富有精细的细节与元素。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Peaceful_Hamlet_4-Continuation.jpg" alt="宁静山村 – 续篇 IV"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">宁静山村 – 续篇 IV</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">9.8 × 6.7 cm (3.9 × 2.6 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%AE%81%E9%9D%99%E5%B1%B1%E6%9D%91%20%E2%80%93%20%E7%BB%AD%E7%AF%87%20IV&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">大型四联村庄画作的收尾部分，细节丰富。村庄以一座瞭望塔和悬崖峭壁作为终章。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Town Ruins Continuation Series (I, II, III) -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_1-Continuation.jpg" alt="城镇废墟 – 续篇 I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">城镇废墟 – 续篇 I</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%9F%8E%E9%95%87%E5%BA%9F%E5%A2%9F%20%E2%80%93%20%E7%BB%AD%E7%AF%87%20I&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">被大自然逐渐吞没覆盖的荒废村落三联画作的第一部分。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_2-Continuation.jpg" alt="城镇废墟 – 续篇 II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">城镇废墟 – 续篇 II</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%9F%8E%E9%95%87%E5%BA%9F%E5%A2%9F%20%E2%80%93%20%E7%BB%AD%E7%AF%87%20II&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">被大自然逐渐侵蚀荒废的村落三联画作的第二部分。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Town_Ruins_3-Continuation.jpg" alt="城镇废墟 – 续篇 III"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">城镇废墟 – 续篇 III</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">11.9 × 8.9 cm (4.7 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%9F%8E%E9%95%87%E5%BA%9F%E5%A2%9F%20%E2%80%93%20%E7%BB%AD%E7%AF%87%20III&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">被大自然逐渐覆盖荒废的村落三联画作的最终部分。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cliff Village Continuation Pair -->
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village.jpg" alt="悬崖村庄 – 续篇"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">悬崖村庄 – 续篇</p>
+          <p class="drawing-meta">石墨, 140gsm, 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E6%82%AC%E5%B4%96%E6%9D%91%E5%BA%84%20%E2%80%93%20%E7%BB%AD%E7%AF%87&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅充满想象力的作品，融入了更多自然元素以及屋顶与建筑上的斑驳裂纹。这是两联村庄画作的第一部分。我非常喜欢创作连贯的作品，将它们组合在一起时会展现出独特的意境。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/cliff_village_continuation.jpg" alt="山脊远眺 – 续篇"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">山脊远眺 – 续篇</p>
+          <p class="drawing-meta">石墨, 140gsm, 2025</p>
+          <p class="drawing-meta">15.0 × 10.0 cm (5.9 × 3.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E5%B1%B1%E8%84%8A%E8%BF%9C%E7%9C%BA%20%E2%80%93%20%E7%BB%AD%E7%AF%87&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">村庄的第二部分，展现了另一座延伸至雄伟教堂的桥梁。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Small Drawings -->
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Abandoned_Village.jpg" alt="遗落荒村"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">遗落荒村</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">11.5 × 6.1 cm (4.5 × 2.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E9%81%97%E8%90%BD%E8%8D%92%E6%9D%91&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一座荒废的村落，我的初衷是捕捉被自然重新覆盖的荒村所具有的静谧之美。画作中散发着深邃而真实的宁静感。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Fishing_Island.jpg" alt="宁静渔岛"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">宁静渔岛</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">14.5 × 8.5 cm (5.7 × 3.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%AE%81%E9%9D%99%E6%B8%94%E5%B2%9B&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">灵感源自科托尔湾带有教堂的微型岛屿。我非常喜爱小巧的建筑，岛上的孤寂小屋与教堂唤起了一种宁静与自由的感受。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Galata_Tower.jpg" alt="加拉达塔"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">加拉达塔</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">11.6 × 7.3 cm (4.6 × 2.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%8A%A0%E6%8B%89%E8%BE%BE%E5%A1%94&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">这幅画描绘了伊斯坦布尔著名的加拉达塔。这不是虚构的想象，而是根据真实摄影参考绘制而成。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Greek_Inspired_Village.jpg" alt="希腊风情村落"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">希腊风情村落</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">12.0 × 9.5 cm (4.7 × 3.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%B8%8C%E8%85%8A%E9%A3%8E%E6%83%85%E6%9D%91%E8%90%BD&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">灵感来自希腊群岛的村庄，尤其是圣托里尼周边。小巧的风车、布满细致裂痕的平顶屋面和丰富细节生动捕捉了希腊风情。背景中隐约浮现克里特岛的山脉，从圣托里尼极少能望见此景。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Hill_Citadel.jpg" alt="山巅城堡"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">山巅城堡</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">11.0 × 8.5 cm (4.3 × 3.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%B1%B1%E5%B7%85%E5%9F%8E%E5%A0%A1&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">画面展现了高耸于城镇之上的巍峨山顶城堡，下方另一座山丘衬托出城堡与普通民居之间悬殊的比例反差。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Japanese Cliff Settlement.jpg" alt="悬崖日式聚落"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">悬崖日式聚落</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">13.5 × 8.2 cm (5.3 × 3.2 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E6%82%AC%E5%B4%96%E6%97%A5%E5%BC%8F%E8%81%9A%E8%90%BD&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一座建立在斜坡悬崖上的日式城镇，包含大量精致的微缩元素与细节，从小灌木到整座宝塔均生动呈现。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Kaleidoscope_Of_Art.jpg" alt="艺术万花筒"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">艺术万花筒</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">14.0 × 14.0 cm (5.5 × 5.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E8%89%BA%E6%9C%AF%E4%B8%87%E8%8A%B1%E7%AD%92&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一次崭新的艺术尝试：以万花筒般的形式向四面八方延伸绽放的奇妙村落。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Machine.jpg" alt="中世纪机械城"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">中世纪机械城</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">12.5 × 8.7 cm (4.9 × 3.4 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E4%B8%AD%E4%B8%96%E7%BA%AA%E6%9C%BA%E6%A2%B0%E5%9F%8E&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">中世纪建筑风格与更为现代的机械技术相结合，融合了巨轮与精密复杂的装置。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Medieval_Ornate_Window.jpg" alt="哥特式华美花窗"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">哥特式华美花窗</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">14.0 × 8.0 cm (5.5 × 3.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%93%A5%E7%89%B9%E5%BC%8F%E5%8D%8E%E7%BE%8E%E8%8A%B1%E7%AA%97&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">哥特式花窗精细手绘，生动展现了窗洞、彩色玻璃纹路以及窗框上繁复的雕刻装饰。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/Murcia_Cathedral.jpg" alt="穆尔西亚大教堂"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">穆尔西亚大教堂</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">13.0 × 9.0 cm (5.1 × 3.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E7%A9%86%E5%B0%94%E8%A5%BF%E4%BA%9A%E5%A4%A7%E6%95%99%E5%A0%82&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">西班牙穆尔西亚大教堂的精美建筑描绘。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/rocky_citadel.jpg" alt="磐石城堡"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">磐石城堡</p>
+          <p class="drawing-meta">石墨, 140gsm, 2025</p>
+          <p class="drawing-meta">15.0 × 7.0 cm (5.9 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E7%A3%90%E7%9F%B3%E5%9F%8E%E5%A0%A1&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅融合了南欧中世纪与地中海建筑风情的奇幻画作，交织着罗马式与哥特式风格。画面极具层次感，引人瞩目地导向由教堂和宫殿坐镇的村落最高处。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/bled_island.jpg" alt="布莱德岛"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">布莱德岛</p>
+          <p class="drawing-meta">石墨, 140gsm, 2025</p>
+          <p class="drawing-meta">12.0 × 7.0 cm (4.7 × 2.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E5%B8%83%E8%8E%B1%E5%BE%B7%E5%B2%9B&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">以我标志性的绘画风格重新诠释的斯洛文尼亚布莱德岛，融入了大量精致细腻的细节。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/small_mountain_village.jpg" alt="静谧山村"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">静谧山村</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">9.0 × 13.0 cm (3.5 × 5.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E9%9D%99%E8%B0%A7%E5%B1%B1%E6%9D%91&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">依偎在山峦斜坡间的迷人静谧小村庄，充满了温馨细腻的细节。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 2: 中型画作 -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">中型画作</h2>
+      <span class="category-count">9 幅作品</span>
+    </div>
+    <div class="drawing-grid drawing-grid--medium">
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Cascading_Cliffs.jpg" alt="层叠悬崖"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">层叠悬崖</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%B1%82%E5%8F%A0%E6%82%AC%E5%B4%96&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">坐落在悬崖上的大型村庄，由一条蜿蜒漫长的高架桥连接，展现了从自然景物到微型器物极其多样的建筑与细节。雄伟的山脉在村庄上方巍然耸立。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Island_Kingdom.jpg" alt="海岛王国"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">海岛王国</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">21.0 × 15.0 cm (8.3 × 5.9 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E6%B5%B7%E5%B2%9B%E7%8E%8B%E5%9B%BD&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅包罗万象的自由奇幻画作，融合了中世纪、亚洲以及欧洲等多种建筑风格。山脚底部是一座港口，而山峰顶端则坐落着灵感源自土耳其建筑及圣索菲亚大教堂的宏伟主宫殿。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Ljubljana_Postcard.jpg" alt="卢布尔雅那明信片"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">卢布尔雅那明信片</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E5%8D%A2%E5%B8%83%E5%B0%94%E9%9B%85%E9%82%A3%E6%98%8E%E4%BF%A1%E7%89%87&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">卢布尔雅那的明信片风光：普列舍伦广场，背景为圣母领报方济各会教堂与普列赤涅克设计的著名三桥。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2026" data-size="medium" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Moorish_Palace.jpg" alt="摩尔宫殿"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">摩尔宫殿</p>
+          <p class="drawing-meta">石墨, 140gsm, 2026</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E6%91%A9%E5%B0%94%E5%AE%AB%E6%AE%BF&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">灵感源自西班牙宫殿，尤其是拥有巍峨城墙与塔楼的阿尔罕布拉宫。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/steampunk_tower.jpg" alt="蒸汽朋克高塔"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">蒸汽朋克高塔</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">21.0 × 29.7 cm (8.3 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E8%92%B8%E6%B1%BD%E6%9C%8B%E5%85%8B%E9%AB%98%E5%A1%94&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅融入19世纪蒸汽朋克技术的奇幻塔楼画作。塔身由三部分组成：带有巨轮和机械驱动装置的底部驱动层、由桥梁连接着错落小屋的过渡中层，以及顶部展现中世纪与哥特风范的宏伟主大厅。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/carst_village.jpg" alt="喀斯特村庄"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">喀斯特村庄</p>
+          <p class="drawing-meta">石墨, 140gsm, 2021</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E5%96%80%E6%96%AF%E7%89%B9%E6%9D%91%E5%BA%84&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">灵感来自斯洛文尼亚喀斯特高地上的村庄。由千百块精巧石头筑成的房屋、美丽的阳台以及坐落于村顶的教堂，是在游历喀斯特地区后作为礼物创作的。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2022" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/french_village.jpg" alt="法国阿尔卑斯风情"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">法国阿尔卑斯风情</p>
+          <p class="drawing-meta">石墨, 140gsm, 2022</p>
+          <p class="drawing-meta">21.0 × 12.0 cm (8.3 × 4.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E6%B3%95%E5%9B%BD%E9%98%BF%E5%B0%94%E5%8D%91%E6%96%AF%E9%A3%8E%E6%83%85&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">灵感来自法国南部的阿尔卑斯山村，特别是依山而建的萨奥尔日村。宁静的民居、带支柱拱券的小巷与桥梁、喷泉、悬挂的街灯，以及村顶巍然耸立的古雅教堂。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_villages.jpg" alt="崇山村落"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">崇山村落</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">29.7 × 18.0 cm (11.7 × 7.1 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E5%B4%87%E5%B1%B1%E6%9D%91%E8%90%BD&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">我所绘制的规模最大的村庄作品之一，由分布在不同峭壁上的五个房屋聚落群组成。中央坐落着大教堂与主宫殿，房屋之间穿插着许多通道、隐秘水井、从石墙垂落的鲜花与丰富细节。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>已售出</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/peaceful_village.jpg" alt="宁静村庄"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">宁静村庄</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">29.7 × 21.0 cm (11.7 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">已售 — 私人收藏</span>
+              <a href="shop-zh.html?artwork=%E5%AE%81%E9%9D%99%E6%9D%91%E5%BA%84&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">坐落于山峦间的宁静如画港湾，洋溢着温暖气息、自然生机与静谧的隐藏角落。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 3: 大型画作 -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">大型画作</h2>
+      <span class="category-count">5 幅作品</span>
+    </div>
+    <div class="drawing-grid drawing-grid--large">
+      <div class="drawing-card" data-year="2024" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>已售出</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/santa_maria_del_fiore.jpg" alt="佛罗伦萨圣母百花大教堂"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">佛罗伦萨圣母百花大教堂</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">29.7 × 42.0 cm (11.7 × 16.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">已售 — 私人收藏</span>
+              <a href="shop-zh.html?artwork=%E4%BD%9B%E7%BD%97%E4%BC%A6%E8%90%A8%E5%9C%A3%E6%AF%8D%E7%99%BE%E8%8A%B1%E5%A4%A7%E6%95%99%E5%A0%82&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">我最重要的代表作之一，描绘了佛罗伦萨宏伟的主座圣母百花大教堂。这是我最挚爱的早期文艺复兴建筑之一，细致呈现了其巨大的穹顶、饰满雕像的庄严立面及中央大玫瑰窗。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2025" data-size="large" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--sold"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--sold"><span class="sticker-dot--sold"></span>已售出</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/mont_saint_michel.jpg" alt="法国圣米歇尔山"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">法国圣米歇尔山</p>
+          <p class="drawing-meta">石墨, 140gsm, 2025</p>
+          <p class="drawing-meta">29.7 × 42.0 cm (11.7 × 16.5 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">已售 — 私人收藏</span>
+              <a href="shop-zh.html?artwork=%E6%B3%95%E5%9B%BD%E5%9C%A3%E7%B1%B3%E6%AD%87%E5%B0%94%E5%B1%B1&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">描绘了法国著名的圣米歇尔山，巍峨的修道院耸立在美丽的历史村镇之上。这是我最喜爱的哥特式建筑之一，深刻启发了我之后画作中对这些元素的运用。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="large" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/Vestigia.jpg" alt="Vestigia –「当透视与艺术相遇」"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">Vestigia –「当透视与艺术相遇」</p>
+          <p class="drawing-meta">石墨, 140gsm, 2023</p>
+          <p class="drawing-meta">42.0 × 29.7 cm (16.5 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=Vestigia%20%E2%80%93%E3%80%8C%E5%BD%93%E9%80%8F%E8%A7%86%E4%B8%8E%E8%89%BA%E6%9C%AF%E7%9B%B8%E9%81%87%E3%80%8D&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅以宏伟大教堂为核心的大型复杂力作。它展现了现代城市的缩影：现代高楼、古老建筑、历史古迹与破败废墟相互交织。我的目标是表现某种动荡与灾难留下的分裂印记。由此得名“Vestigia”（痕迹），寓意无法抹去的岁月烙印。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="medium" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker"><span class="sticker-value">价格面议</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_tower.jpg" alt="中世纪高塔"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">中世纪高塔</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">21.0 × 29.7 cm (8.3 × 11.7 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--available">可收藏, 已装裱， 价格面议</span>
+              <a href="shop-zh.html?artwork=%E4%B8%AD%E4%B8%96%E7%BA%AA%E9%AB%98%E5%A1%94&type=original#inquiries" class="museum-acquire-link">收藏原画 / 版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅较大尺寸的蒸汽朋克风格画作，采用自由且富有表现力的插画透视手法。塔楼融合了从中世纪屋顶、希腊石柱到罗马式拱窗的多元建筑元素。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/living_on_the_edge.jpg" alt="黄金比例之崖"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">黄金比例之崖</p>
+          <p class="drawing-meta">石墨, 140gsm, 2023</p>
+          <p class="drawing-meta">21.0 × 14.8 cm (8.3 × 5.8 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E9%BB%84%E9%87%91%E6%AF%94%E4%BE%8B%E4%B9%8B%E5%B4%96&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">严格按照黄金分割比例绘制。画作展现了横跨整个山谷的村落，两个区域由一座长桥紧密相连。下方流淌的河流旁散布着农耕田地与宁静教堂。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- CATEGORY 4: 趣味随笔画作 -- -->
+  <section class="section-category">
+    <div class="category-header">
+      <h2 class="category-title">趣味随笔画作</h2>
+      <span class="category-count">8 幅作品</span>
+    </div>
+    <div class="drawing-grid">
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_house.jpg" alt="中世纪木屋 I"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">中世纪木屋 I</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E4%B8%AD%E4%B8%96%E7%BA%AA%E6%9C%A8%E5%B1%8B%20I&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">中世纪风格的奇趣房屋，带有众多机械构件：一侧是由齿轮驱动直达房顶的升降机，另一侧配有将各类物品吊运至楼层内部的起重吊车。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/on_the_cliffs.jpg" alt="悬崖层叠塔楼"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">悬崖层叠塔楼</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E6%82%AC%E5%B4%96%E5%B1%82%E5%8F%A0%E5%A1%94%E6%A5%BC&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">起初只是一幅中世纪草图，随后迅速向高空攀升并叠加上密集的微型楼层。最顶端设有用以观星的天文台与时钟，悬崖边缘还停泊着一艘运输飞艇。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/medieval_cottage.jpg" alt="中世纪木屋 II"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">中世纪木屋 II</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E4%B8%AD%E4%B8%96%E7%BA%AA%E6%9C%A8%E5%B1%8B%20II&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">我个人极为偏爱的第二座中世纪房屋，更复杂地展现了起重吊车系统的构造与运作，侧面通往屋顶顶端的长梯尤具特色。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2023" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="eager" fetchpriority="high" decoding="async" src="brand_assets/portfolio/cliff_towers.jpg" alt="悬崖塔楼"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">悬崖塔楼</p>
+          <p class="drawing-meta">黑墨水, 140gsm, 2023</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E6%82%AC%E5%B4%96%E5%A1%94%E6%A5%BC&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">矗立在高耸峭壁上的小巧塔楼，巧妙融合了中世纪与传统中国建筑风格。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2024" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/pillaring_build.jpg" alt="柱式建筑"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">柱式建筑</p>
+          <p class="drawing-meta">石墨, 140gsm, 2024</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E6%9F%B1%E5%BC%8F%E5%BB%BA%E7%AD%91&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅精致的小品画作，描绘了一座饰有众多石柱与典雅穹顶的华丽建筑。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="architecture">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/temple.jpg" alt="寺庙"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">寺庙</p>
+          <p class="drawing-meta">石墨, 140gsm, 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E5%AF%BA%E5%BA%99&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅早期创作，描绘了一座拥有六层重檐与精美窗棂的东亚传统寺庙建筑。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/towers.jpg" alt="塔楼集锦"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">塔楼集锦</p>
+          <p class="drawing-meta">黑墨水, 140gsm, 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E5%A1%94%E6%A5%BC%E9%9B%86%E9%94%A6&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">矗立在高耸峭壁上的小巧塔楼，巧妙融合了中世纪与传统中国建筑风格。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="drawing-card" data-year="2021" data-size="small" data-theme="fantasy">
+        <div class="drawing-img-wrap"><div class="drawing-img-frame"><div class="drawing-sticker drawing-sticker--nfs"><span class="sticker-frame">已装裱，</span> <span class="sticker-value sticker-value--nfs">非卖品</span></div><img loading="lazy" decoding="async" src="brand_assets/portfolio/mountain_palaces.jpg" alt="高山宫殿"></div></div>
+        <div class="drawing-info">
+          <p class="drawing-title">高山宫殿</p>
+          <p class="drawing-meta">石墨, 140gsm, 2021</p>
+          <p class="drawing-meta">14.8 × 21.0 cm (5.8 × 8.3 in)</p>
+                    <div class="museum-label-block">
+            <div class="museum-status-row">
+              <span class="museum-status-badge museum-status-badge--private">私人收藏</span>
+              <a href="shop-zh.html?artwork=%E9%AB%98%E5%B1%B1%E5%AE%AB%E6%AE%BF&type=print#inquiries" class="museum-acquire-link">订购档案级版画 →</a>
+            </div>
+          </div>
+          <button type="button" class="drawing-desc-btn" aria-expanded="false" data-see-text="查看描述" data-hide-text="隐藏描述">
+            <span>查看描述</span>
+            <svg class="desc-btn-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.5 3.75L5 6.25L7.5 3.75" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="drawing-desc-wrap">
+            <div class="drawing-desc-inner">
+              <p class="drawing-desc">一幅早期画作，描绘了坐落于不同山峦巅峰的宫殿群——有的宏伟落成，有的仍在兴建之中。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- FOOTER -- -->
+      <!-- ── FOOTER BAR (MAKSART 2026) ── -->
+      <footer>
+    <div class="footer-editorial-grid">
+      <div class="footer-col">
+        <span class="footer-wordmark">MAKS ART</span>
+        <span class="footer-location">斯洛文尼亚，卢布尔雅那</span>
+        <a href="mailto:info@maksart.eu" class="footer-email-link">info@maksart.eu</a>
+        <p class="footer-shipping-note">博物馆级收藏铅笔版画 (140gsm) 与原作，采用藏家级防护包装配送至欧盟各地。</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">探索</span>
+        <ul class="footer-nav-list">
+          <li><a href="portfolio-zh.html" class="footer-nav-link">作品集</a></li>
+          <li><a href="over-the-years-zh.html" class="footer-nav-link">岁月留痕</a></li>
+          <li><a href="gallery-3d-zh.html" class="footer-nav-link">3D 画廊</a></li>
+          <li><a href="exhibitions-zh.html" class="footer-nav-link">展览</a></li>
+          <li><a href="process-zh.html" class="footer-nav-link">创作过程</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-heading">收藏与联系</span>
+        <ul class="footer-nav-list">
+          <li><a href="shop-zh.html" class="footer-nav-link">版画与原作</a></li>
+          <li><a href="shop-zh.html#commissions-guide" class="footer-nav-link">专属定制</a></li>
+          <li><a href="https://maks-art.printify.me/" target="_blank" rel="noopener noreferrer" class="footer-nav-link">周边与卫衣商店 ↗</a></li>
+          <li><a href="https://www.instagram.com/maksart.eu/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@max_ar.t" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <span class="footer-brand">© 2026 MAKS ART, 斯洛文尼亚，卢布尔雅那</span>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+</body>
+</html>
